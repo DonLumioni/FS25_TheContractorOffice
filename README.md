@@ -2,7 +2,7 @@
 
 Decorative office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC), for use alongside The Contractor by Ozz. It does not modify or include that mod. Publisher: DonLumioni.
 
-**Version 0.0.8.0.** `FS25_TheContractorOffice.zip` is ready to install: copy it into your FS25 `mods` folder. Seen working in game in 0.0.6.0: oak texture, wall map with field outlines, game-time clock, toilet door. Changes since (lights removed, new logo, colour choices, single tab) are not yet tested. Save and reload has not been checked.
+**Version 0.0.8.0.** `FS25_TheContractorOffice.zip` is ready to install: copy it into your FS25 `mods` folder. Seen working in game in 0.0.6.0: oak texture, wall map with field outlines, game-time clock, toilet door. Seen working in 0.0.8.0: colour choices on sofas and kitchens, and colours kept after save and reload (confirmed by the user).
 
 Everything is in one construction tab, **The Contractor Office**. Sofas, the armchair and the kitchen units have colour choices:
 
