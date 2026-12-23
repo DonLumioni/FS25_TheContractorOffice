@@ -1,8 +1,8 @@
-# FS25 Contractor Office Furniture
+# The Contractor Office (FS25)
 
 Decorative office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC), for use alongside The Contractor by Ozz. It does not modify or include that mod. Publisher: DonLumioni.
 
-**Version 0.0.4.0.** `FS25_ContractorOfficeFurniture.zip` is converted and ready to install: copy it into your FS25 `mods` folder. Owner's test: furniture loads and places, and collision works on a sofa, the round table and a wall divider. Not every item, or save and reload, has been checked.
+**Version 0.0.4.0.** `FS25_TheContractorOffice.zip` is converted and ready to install: copy it into your FS25 `mods` folder. Owner's test: furniture loads and places, and collision works on a sofa, the round table and a wall divider. Not every item, or save and reload, has been checked.
 
 ![Example layout](docs/example_room.png)
 
