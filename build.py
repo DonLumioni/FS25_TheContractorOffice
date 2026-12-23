@@ -134,7 +134,7 @@ items = "".join(f'\n        <storeItem xmlFilename="xml/{k}.xml"/>' for k, _, _ 
 write("modDesc.xml", f'''<?xml version="1.0" encoding="utf-8"?>
 <modDesc descVersion="116">
     <author>DonLumioni</author>
-    <version>0.0.2.0</version>
+    <version>0.0.3.0</version>
     <title><en>Contractor Office Furniture (test)</en></title>
     <description><en>Test build: briefing table for checking seat marker fit.</en></description>
     <iconFilename>icon.dds</iconFilename>
@@ -146,6 +146,11 @@ write("modDesc.xml", f'''<?xml version="1.0" encoding="utf-8"?>
     </constructionCategories>
 </modDesc>
 ''')
+
+# Use the binary models made with GIANTS i3dConverter: FS25 gives text-only meshes no working collision.
+# If the geometry above changes, convert again and replace the files in i3d_binary/.
+for f in os.listdir("i3d_binary"):
+    shutil.copy(f"i3d_binary/{f}", f"{OUT}/i3d/{f}")
 
 with zipfile.ZipFile(OUT + ".zip", "w", zipfile.ZIP_DEFLATED) as z:
     for root, _, files in os.walk(OUT):
