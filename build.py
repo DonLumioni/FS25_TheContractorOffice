@@ -623,7 +623,7 @@ if __name__ == "__main__":
 <modDesc descVersion="116">
     <author>DonLumioni</author>
     <version>0.0.4.0</version>
-    <title><en>Contractor Office Furniture</en></title>
+    <title><en>The Contractor Office</en></title>
     <description><en>Office, meeting room, staff room, kitchen and washroom furniture, plus wall dividers, for use alongside The Contractor.</en></description>
     <iconFilename>icon.dds</iconFilename>
     <multiplayer supported="true"/>
@@ -644,7 +644,7 @@ set FAILED=
 for %%F in (i3d\*.i3d) do if not exist "i3d\%%~nxF.shapes" set FAILED=1
 if defined FAILED goto failed
 if not exist "READY" mkdir "READY"
-tar -a -cf "READY\FS25_ContractorOfficeFurniture.zip" modDesc.xml icon.dds xml images i3d
+tar -a -cf "READY\FS25_TheContractorOffice.zip" modDesc.xml icon.dds xml images i3d
 if errorlevel 1 goto failed
 echo.
 echo SUCCESS. The mod is in the READY folder.
