@@ -2,7 +2,11 @@
 
 Decorative office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC), for use alongside The Contractor by Ozz. It does not modify or include that mod. Publisher: DonLumioni.
 
-**Version 0.0.7.0.** `FS25_TheContractorOffice.zip` is ready to install: copy it into your FS25 `mods` folder. Seen working in game in 0.0.6.0: oak texture, wall map with field outlines, game-time clock, toilet door. 0.0.7.0 (lights removed, new logo) is not yet tested. Save and reload has not been checked.
+**Version 0.0.8.0.** `FS25_TheContractorOffice.zip` is ready to install: copy it into your FS25 `mods` folder. Seen working in game in 0.0.6.0: oak texture, wall map with field outlines, game-time clock, toilet door. Changes since (lights removed, new logo, colour choices, single tab) are not yet tested. Save and reload has not been checked.
+
+Everything is in one construction tab, **The Contractor Office**. Sofas, the armchair and the kitchen units have colour choices:
+
+![Colours](docs/colours.png)
 
 ![Logo](docs/logo.png)
 
@@ -10,7 +14,7 @@ Decorative office, meeting room, staff room, kitchen and washroom furniture for 
 
 ## Building from source
 
-`python3 build.py` (needs Pillow and NumPy) creates `conversion_kit.zip`, which is not installable as it stands. Extract it into an empty folder, add GIANTS' `i3dConverter.exe` (from the FS25 Blender exporter download; not included here) and run `convert_and_pack.bat`. The finished mod appears in `READY`. `python3 room.py` draws the example layout. Later versions are layered on the converted models in this order: `proto.py` (0.0.5.0), `upd.py` with `wood.py` (0.0.6.0), `logo.py` and `update.py` (0.0.7.0).
+`python3 build.py` (needs Pillow and NumPy) creates `conversion_kit.zip`, which is not installable as it stands. Extract it into an empty folder, add GIANTS' `i3dConverter.exe` (from the FS25 Blender exporter download; not included here) and run `convert_and_pack.bat`. The finished mod appears in `READY`. `python3 room.py` draws the example layout. Later versions are layered on the converted models in this order: `proto.py` (0.0.5.0), `upd.py` with `wood.py` (0.0.6.0), `logo.py` and `update.py` (0.0.7.0), `colours.py` (0.0.8.0).
 
 ## Known limitations
 
@@ -22,6 +26,7 @@ Decorative office, meeting room, staff room, kitchen and washroom furniture for 
 
 ## Version history
 
+- 0.0.8.0: fabric colours for sofas and armchair, cupboard and worktop colours for kitchen units, one construction tab.
 - 0.0.7.0: removed ceiling light, floor lamp, desk lamp and toilet light; new logo.
 - 0.0.6.0: oak texture, field outlines on the wall map.
 - 0.0.5.0: toilet room with door, game-time clock, map of the current farm.
