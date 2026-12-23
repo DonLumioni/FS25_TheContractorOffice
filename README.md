@@ -2,7 +2,7 @@
 
 Decorative office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC), for use alongside The Contractor by Ozz. It does not modify or include that mod. Publisher: DonLumioni.
 
-**Version 0.0.13.0.** `FS25_TheContractorOffice.zip` is converted and ready to install: copy it into your FS25 `mods` folder. It has passed file checks. 0.0.12.0 showed pictures upside down in game; the 0.0.13.0 fix is **not yet confirmed in game**. Seen working in earlier versions: oak texture, game-time clock, toilet door, wall map field outlines, colour choices (kept after save and reload) and the Chesterfields.
+**Version 1.0 (1.0.0.0 in game).** `FS25_TheContractorOffice.zip` is ready to install: copy it into your FS25 `mods` folder. Private release.
 
 **Before publishing:** the photographs were supplied by the author; confirm rights to each one, and check for other farms' names and registration plates. The John Deere and Massey Ferguson logos on the jackets are used on the author's statement that both have approved it; check that the approval covers a publicly shared game mod. Job board and locker names are made up.
 
@@ -33,6 +33,7 @@ Models added or remade in 0.0.12.0 (shop icons; the wall map icon uses a stand-i
 
 ## Version history
 
+- 1.0.0.0: first release. Same content as 0.0.13.0.
 - 0.0.13.0: pictures, screens, signs, photos, the clock face and the maps turned the right way up; blank job card filled.
 - 0.0.12.0: panelled and brick walls with windows and opening doors, painted versions of the old dividers, country kitchen with dresser and range, remade desk, meeting, staff room, washroom and safety items, key rack, lockers, PPE station, new work trousers and boot rack and a plain toilet, in-game map on the map tables.
 - 0.0.11.0: new bookcase, rug, coat stand, plant and trophy cabinet; framed photographs; Cornhill company sign.
