@@ -2,7 +2,7 @@
 
 Decorative office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC), for use alongside The Contractor by Ozz. It does not modify or include that mod. Publisher: DonLumioni.
 
-**Version 0.0.9.0.** `FS25_TheContractorOffice.zip` is ready to install: copy it into your FS25 `mods` folder. Seen working in game in 0.0.6.0: oak texture, wall map with field outlines, game-time clock, toilet door. Seen working in 0.0.8.0: colour choices on sofas and kitchens, and colours kept after save and reload (confirmed by the user). The 0.0.9.0 Chesterfields are not yet tested in game.
+**Version 0.0.10.0.** `FS25_TheContractorOffice.zip` is ready to install: copy it into your FS25 `mods` folder. Seen working in game in 0.0.6.0: oak texture, wall map with field outlines, game-time clock, toilet door. Seen working in 0.0.8.0: colour choices on sofas and kitchens, and colours kept after save and reload (confirmed by the user). The 0.0.9.0 Chesterfields looked good in game (user). The 0.0.10.0 office set and oval table are not yet tested in game.
 
 ![Chesterfields, preview render](docs/chesterfield.png)
 
@@ -28,6 +28,7 @@ Everything is in one construction tab, **The Contractor Office**. Sofas, the arm
 
 ## Version history
 
+- 0.0.10.0: partner's desks, captain's chair, filing cabinet and L-shaped Chesterfield remade; new oval boardroom table; choice of wood.
 - 0.0.9.0: armchair and 2 and 3 seat sofas remade as worn leather Chesterfields, six leather colours.
 - 0.0.8.0: fabric colours for sofas and armchair, cupboard and worktop colours for kitchen units, one construction tab.
 - 0.0.7.0: removed ceiling light, floor lamp, desk lamp and toilet light; new logo.

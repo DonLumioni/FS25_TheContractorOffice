@@ -43,7 +43,7 @@ def resample(pts,step):
 def arc(cx,cy,r,a0,a1,n=40):
     return [(cx+r*math.cos(math.radians(a)),cy+r*math.sin(math.radians(a))) for a in np.linspace(a0,a1,n)]
 
-def rbox(m,c,size,r,crown=0,uvs=2.0,n=8,worn=0):
+def rbox(m,c,size,r,crown=0,uvs=2.0,n=2,worn=0):
     if worn: n=20
     """Smooth rounded box; optional domed top."""
     h=np.array(size)/2; inner=h-r; c=np.array(c,float)
