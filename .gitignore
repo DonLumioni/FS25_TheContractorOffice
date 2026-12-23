@@ -2,3 +2,4 @@ kit/
 __pycache__/
 *.png
 !docs/*.png
+conversion_kit.zip
