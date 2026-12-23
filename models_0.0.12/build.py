@@ -32,7 +32,7 @@ os.chdir(here)
 os.makedirs("tex",exist_ok=True); tn.save("tex/tn.png"); bn.save("tex/bn.png"); dc.leather_maps()[1].save("tex/ln.png")
 for k,im in TEX.items():
     im=im.convert("RGB"); n=1024 if max(im.size)>600 else 512
-    im.save(f"tex/{k}.png"); save_dds_mips(im.resize((n,n),Image.LANCZOS),f"{S}/images/art/{k}.dds")
+    im.save(f"tex/{k}.png"); save_dds_mips(im.resize((n,n),Image.LANCZOS).transpose(Image.FLIP_TOP_BOTTOM) if k not in ("panelWalnut","trimOak","brick") else im.resize((n,n),Image.LANCZOS),f"{S}/images/art/{k}.dds")
 T["map"].convert("RGB").crop((341,0,1707,1365)).save("tex/mapIcon.png")
 save_dds_mips(bn.convert("RGB"),S+"/images/brickNormal.dds")
 
@@ -77,7 +77,7 @@ def bounds_box(M):
 def model(x): return x[0] if isinstance(x,tuple) else x
 def mapface(side,y=None,cy=None,z=None):
     """Square face showing the playable area of the map overview, north at the top / far edge."""
-    h=side/2; M=dc.new(); uv=[(.25,.75),(.75,.75),(.75,.25),(.25,.25)]
+    h=side/2; M=dc.new(); uv=[(.25,.25),(.75,.25),(.75,.75),(.25,.75)]
     if y is None: dc.quad(M["map"],[(-h,cy-h,z),(h,cy-h,z),(h,cy+h,z),(-h,cy+h,z)],uv,(0,0,1))
     else: dc.quad(M["map"],[(-h,y,h),(h,y,h),(h,y,-h),(-h,y,-h)],uv,(0,1,0))
     return M
