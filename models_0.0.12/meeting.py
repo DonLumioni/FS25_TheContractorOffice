@@ -30,11 +30,11 @@ DAYS=["MONDAY","TUESDAY","WEDNESDAY","THURSDAY","FRIDAY"]
 JOBS=[("Mowing","Top Field","Dave - Tractor 1"),("Baling","Long Meadow","Tom - Baler"),("Muck cart","Bank Farm","Sarah - Loader"),
       ("Drilling","12 Acre","Dave - Tractor 2"),("Spraying","Brook Side","Sarah - Sprayer"),("Hedges","Mill Lane","Tom - Tractor 3"),
       ("Silage","Home Farm","ALL HANDS"),("Ploughing","Far Piece","Dave - Tractor 1"),("Servicing","Workshop","Tom - Combine"),
-      ("Haulage","Grain store","Sarah - Pickup"),("Rolling","Church Field","Dave - Quad")]
+      ("Haulage","Grain store","Sarah - Pickup"),("Rolling","Church Field","Dave - Quad"),("Fencing","Top Field","Tom - Post driver")]
 CARDS=((250,240,150),(250,250,244),(178,218,240),(186,232,170),(248,196,150))
 def cards_image():
     im=Image.new("RGB",(1024,1024),(250,250,244))
-    for i,(a,b,c) in enumerate(JOBS+[("","","")]):
+    for i,(a,b,c) in enumerate(JOBS):
         t=Image.new("RGB",(256,340),CARDS[(i*3)%5]); d=ImageDraw.Draw(t)
         d.rectangle([0,0,255,54],fill=(34,62,46)); d.text((128,28),"JOB %03d"%(141+i),font=font("sans",28),fill=(255,255,255),anchor="mm")
         for j,(s,sz) in enumerate(((a,66),(b,52),(c,38))):
