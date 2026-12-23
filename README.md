@@ -2,22 +2,13 @@
 
 Decorative office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC), for use alongside The Contractor by Ozz. It does not modify or include that mod. Publisher: DonLumioni.
 
-**Version 0.3.0.0: not yet tested in game.** The last version tested in game was 0.0.3.0 (two tables; collision and selection worked), which is in this repository's history.
+**Version 0.0.4.0.** `FS25_ContractorOfficeFurniture.zip` is converted and ready to install: copy it into your FS25 `mods` folder. Owner's test: furniture loads and places, and collision works on a sofa, the round table and a wall divider. Not every item, or save and reload, has been checked.
 
 ![Example layout](docs/example_room.png)
 
-## Important: convert before installing
-
-`FS25_ContractorOfficeFurniture.zip` here holds text models. FS25 needs them converted, otherwise collision and selection do not work.
-
-1. Extract the ZIP into a new, empty folder.
-2. Copy GIANTS' `i3dConverter.exe` into that folder (it is in the FS25 Blender exporter download on gdn.giants-software.com, and is not included here).
-3. Run `convert_and_pack.bat`. If FS25 is not in the default Steam folder, edit the path at the top of the file.
-4. Copy `READY\FS25_ContractorOfficeFurniture.zip` into your FS25 `mods` folder.
-
 ## Building from source
 
-`python3 build.py` (needs Pillow and NumPy) creates the ZIP and `sheet.png`. `python3 room.py` draws the example layout.
+`python3 build.py` (needs Pillow and NumPy) creates `conversion_kit.zip`, which is not installable as it stands. Extract it into an empty folder, add GIANTS' `i3dConverter.exe` (from the FS25 Blender exporter download; not included here) and run `convert_and_pack.bat`. The finished mod appears in `READY`. `python3 room.py` draws the example layout.
 
 ## Known limitations
 
@@ -29,7 +20,7 @@ Decorative office, meeting room, staff room, kitchen and washroom furniture for 
 
 ## Version history
 
-- 0.3.0.0: 73 items in six construction tabs, including all 44 from the brief.
+- 0.0.4.0 (first called 0.3.0.0): 73 items in six construction tabs, including all 44 from the brief.
 - 0.0.3.0: two test tables with binary models; collision and selection confirmed.
 
 ## Assets and licensing

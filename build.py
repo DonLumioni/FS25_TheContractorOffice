@@ -622,7 +622,7 @@ if __name__ == "__main__":
   write("modDesc.xml", f'''<?xml version="1.0" encoding="utf-8"?>
 <modDesc descVersion="116">
     <author>DonLumioni</author>
-    <version>0.3.0.0</version>
+    <version>0.0.4.0</version>
     <title><en>Contractor Office Furniture</en></title>
     <description><en>Office, meeting room, staff room, kitchen and washroom furniture, plus wall dividers, for use alongside The Contractor.</en></description>
     <iconFilename>icon.dds</iconFilename>
@@ -661,7 +661,7 @@ echo FAILED. Send a screenshot of this window.
 echo.
 pause
 ''', nl="\r\n")
-  with zipfile.ZipFile("FS25_ContractorOfficeFurniture.zip","w",zipfile.ZIP_DEFLATED) as z:
+  with zipfile.ZipFile("conversion_kit.zip","w",zipfile.ZIP_DEFLATED) as z:
       for root,_,files in os.walk(KIT):
           for f in sorted(files):
               p = os.path.join(root,f); z.write(p, os.path.relpath(p,KIT))
