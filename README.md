@@ -6,6 +6,10 @@ Office, meeting room, staff room, kitchen and washroom furniture for Farming Sim
 
 **Version 0.1.8 (0.1.8.1 in game), still in development.**
 
+![Boardroom](docs/screens/1_boardroom.jpg)
+
+![Staff room](docs/screens/4_staff_room.jpg)
+
 ## Install
 
 Copy `FS25_TheContractorOffice.zip` into your FS25 `mods` folder. Don't unzip it. If you had an earlier version, replace it; items you have already placed stay where they are.
@@ -26,17 +30,19 @@ These work with or without it:
 
 ![Field numbers on the maps, example](docs/map_numbers.png)
 
-![Oval boardroom table in use, weather screen and door signs](docs/boardroom_in_use.png)
+![Boardroom table in use](docs/screens/2_boardroom_table.jpg)
 
-![Pool table and cue stand](docs/pool.png)
+![Trophy cabinet](docs/screens/3_trophy_cabinet.jpg)
 
-![Trophy cabinet and mugs](docs/trophies_and_mugs.png)
+![Pool table and cue stand](docs/screens/5_pool_table.jpg)
+
+![Staff lockers](docs/screens/6_staff_lockers.jpg)
 
 ![Contracting award](docs/award.png)
 
 ![Chesterfields](docs/chesterfield.png)
 
-The pictures are computer previews with made-up company names. Sofas, wooden furniture, kitchen units, the pool table and the cue stand have colour choices.
+The pictures are computer renders of the mod's models, not in-game screenshots, with made-up company and staff names. The floor is not part of the mod. Sofas, wooden furniture, kitchen units, the pool table and the cue stand have colour choices.
 
 ## Known limitations
 
