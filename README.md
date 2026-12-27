@@ -4,7 +4,7 @@
 
 Office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC): 95 items in one construction tab, **The Contractor Office**. It is a compatible add-on for The Contractor by Ozz, released with his OK. It does not modify or include that mod. Publisher: DonLumioni.
 
-**Version 0.1.8 (0.1.8.1 in game), still in development.**
+**Version 0.1.9 (0.1.9.4 in game), still in development.**
 
 ![Boardroom](docs/screens/1_boardroom.jpg)
 
@@ -44,6 +44,14 @@ These work with or without it:
 
 The pictures are computer renders of the mod's models, not in-game screenshots, with made-up company and staff names. The floor is not part of the mod. Sofas, wooden furniture, kitchen units, the pool table and the cue stand have colour choices.
 
+## Things you can use
+
+Walk up to an item with a floating icon and press the key shown:
+
+- **Change clothes** at the staff lockers, hi-vis and boot rack, work trousers rack, coat stand or storage cupboard. They open the game's own wardrobe.
+- **Open the workshop** at the machine key board, with all your farm's machines in it, wherever they are parked. With Advanced Damage System and a workshop of your own, it opens that mod's workshop management instead.
+- **Start the tractor** on the contracting award: it starts, revs twice and stops, with the game's own engine sound. In multiplayer only the person who pressed the key hears it.
+
 ## Known limitations
 
 - Chairs and sofas are decoration only. Staff sit on The Contractor's own seat markers, which bring their own chairs.
@@ -53,6 +61,8 @@ The pictures are computer renders of the mod's models, not in-game screenshots, 
 
 ## Version history
 
+- 0.1.9.4: floating icons at the furniture you can use; the tractor on the contracting award starts up.
+- 0.1.9.0 to 0.1.9.3: change clothes at the lockers and other clothes furniture; workshop shortcut at the machine key board.
 - 0.1.8.1: field numbers on all the maps; real staff names on the lockers; papers on the boardroom table no longer flicker.
 - 0.1.8.0: realistic pool table with numbered balls and a choice of green, blue or red cloth; new pool cue stand.
 - 0.1.7.0: printed door signs; oval boardroom table in use, with mugs, papers and a live map; weather screen shows today only.
