@@ -1,43 +1,66 @@
 # The Contractor Office (FS25)
 
-Decorative office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC), a compatible add-on for The Contractor by Ozz, released with his OK. It does not modify or include that mod. Publisher: DonLumioni.
-
-**Version 0.1.0 (0.1.0.0 in game), still in development.** `FS25_TheContractorOffice.zip` is ready to install: copy it into your FS25 `mods` folder.
-
-**Before publishing:** the photographs were supplied by the author; confirm rights to each one, and check for other farms' names and registration plates. The John Deere and Massey Ferguson logos on the jackets are used on the author's statement that both have approved it; check that the approval covers a publicly shared game mod. Job board and locker names are made up.
-
-![Chesterfields, preview render](docs/chesterfield.png)
-
-Everything is in one construction tab, **The Contractor Office**. Sofas, the armchair and the kitchen units have colour choices:
-
-![Colours](docs/colours.png)
-
 ![Logo](docs/logo.png)
 
-![Example layout](docs/example_room.png)
+Office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC): 95 items in one construction tab, **The Contractor Office**. It is a compatible add-on for The Contractor by Ozz, released with his OK. It does not modify or include that mod. Publisher: DonLumioni.
 
-Models added or remade in 0.0.12.0 (shop icons; the wall map icon uses a stand-in drawing):
+**Version 0.1.8 (0.1.8.1 in game), still in development.**
 
-![0.0.12.0](docs/new_0.0.12.png)
+## Install
 
-## Building from source
+Copy `FS25_TheContractorOffice.zip` into your FS25 `mods` folder. Don't unzip it. If you had an earlier version, replace it; items you have already placed stay where they are.
 
-`python3 build.py` (needs Pillow and NumPy) creates `conversion_kit.zip`, which is not installable as it stands. Extract it into an empty folder, add GIANTS' `i3dConverter.exe` (from the FS25 Blender exporter download; not included here) and run `convert_and_pack.bat`. The finished mod appears in `READY`. `python3 room.py` draws the example layout. Later versions are layered on the converted models in this order: `proto.py` (0.0.5.0), `upd.py` with `wood.py` (0.0.6.0), `logo.py` and `update.py` (0.0.7.0), `colours.py` (0.0.8.0), `chesterfield_build.py` with `chesterfield.py` (0.0.9.0). The 0.0.12.0 scripts are in `models_0.0.12`; they also use helpers and photos from the earlier build folders, so they will not run from this repository unchanged. `kit` holds the current unconverted models.
+## It uses your own game
+
+With The Contractor installed, the office shows your own company:
+
+- **Your logo** on the company sign, computers, wall clock, hi-vis jackets, mugs and coasters. If you haven't set one, a generic "Farm Contractors" badge is used.
+- **Your company name** on the contracting award, the trophy cabinet plaque and the mechanic's report.
+- **Your staff** on the locker name tags: the first three permanent workers. A tag stays blank if you have fewer.
+
+These work with or without it:
+
+- **Your land** is highlighted on the wall map and the map tables, and changes when you buy or sell. Every field has its number: a green label if you own it, a cream one if you don't.
+- **The game's weather** is on the weather screen (today) and the wall television (the days ahead).
+- **The clock** shows game time.
+
+![Field numbers on the maps, example](docs/map_numbers.png)
+
+![Oval boardroom table in use, weather screen and door signs](docs/boardroom_in_use.png)
+
+![Pool table and cue stand](docs/pool.png)
+
+![Trophy cabinet and mugs](docs/trophies_and_mugs.png)
+
+![Contracting award](docs/award.png)
+
+![Chesterfields](docs/chesterfield.png)
+
+The pictures are computer previews with made-up company names. Sofas, wooden furniture, kitchen units, the pool table and the cue stand have colour choices.
 
 ## Known limitations
 
 - Chairs and sofas are decoration only. Staff sit on The Contractor's own seat markers, which bring their own chairs.
 - Desk-height items (computer, laptop, radio) may not be placeable over a desk; untested.
 - No lights: use a lighting mod. Appliances do not work.
-- The wall map and both map tables show the current map; only the wall map has field outlines.
+- Names on the job board, noticeboard, whiteboard and paperwork are made up.
 
 ## Version history
 
+- 0.1.8.1: field numbers on all the maps; real staff names on the lockers; papers on the boardroom table no longer flicker.
+- 0.1.8.0: realistic pool table with numbered balls and a choice of green, blue or red cloth; new pool cue stand.
+- 0.1.7.0: printed door signs; oval boardroom table in use, with mugs, papers and a live map; weather screen shows today only.
+- 0.1.6.0: the game's own weather on the weather screen and wall television; your logo on the mugs; new trophy cabinet.
+- 0.1.5.0: detailed tractor on the contracting award.
+- 0.1.4.0: "Our farmland" key on the maps; contracting award with a plaque for your company.
+- 0.1.3.0: your logo on the computers, clock and jackets; owned farmland highlighted on the maps.
+- 0.1.2.0: generic badge when you have no logo of your own.
+- 0.1.1.0: company sign shows your logo from The Contractor.
 - 0.1.0.0: first development release as an add-on for The Contractor. Same content as 1.0.0.0, renumbered.
 - 1.0.0.0: first release. Same content as 0.0.13.0.
 - 0.0.13.0: pictures, screens, signs, photos, the clock face and the maps turned the right way up; blank job card filled.
 - 0.0.12.0: panelled and brick walls with windows and opening doors, painted versions of the old dividers, country kitchen with dresser and range, remade desk, meeting, staff room, washroom and safety items, key rack, lockers, PPE station, new work trousers and boot rack and a plain toilet, in-game map on the map tables.
-- 0.0.11.0: new bookcase, rug, coat stand, plant and trophy cabinet; framed photographs; Cornhill company sign.
+- 0.0.11.0: new bookcase, rug, coat stand, plant and trophy cabinet; framed photographs; company sign.
 - 0.0.10.0: partner's desks, captain's chair, filing cabinet and L-shaped Chesterfield remade; new oval boardroom table; choice of wood.
 - 0.0.9.0: armchair and 2 and 3 seat sofas remade as worn leather Chesterfields, six leather colours.
 - 0.0.8.0: fabric colours for sofas and armchair, cupboard and worktop colours for kitchen units, one construction tab.
@@ -47,72 +70,62 @@ Models added or remade in 0.0.12.0 (shop icons; the wall map icon uses a stand-i
 - 0.0.4.0 (first called 0.3.0.0): 73 items in six construction tabs, including all 44 from the brief.
 - 0.0.3.0: two test tables with binary models; collision and selection confirmed.
 
+## Building from source
+
+The scripts need Python with Pillow and NumPy, and GIANTS' `i3dConverter.exe` (from the FS25 Blender exporter download; not included here). Each version is layered on the converted models of the one before, in this order: `build.py`, `proto.py` (0.0.5.0), `upd.py` with `wood.py` (0.0.6.0), `logo.py` and `update.py` (0.0.7.0), `colours.py` (0.0.8.0), `chesterfield_build.py` with `chesterfield.py` (0.0.9.0), `models_0.0.12`, `source_0.1.8`. They are here for reference: they use helpers and photos from earlier build folders, so they will not run from this repository unchanged. The Lua scripts in the finished mod are in `source_0.1.8/scripts`.
+
 ## Assets and licensing
 
-All models and pictures are generated by the scripts in this repository. No third-party mod assets are included.
+The models are generated by the scripts in this repository. No third-party mod assets are included. The photographs were supplied by the author. The John Deere and Massey Ferguson logos on two jackets belong to their owners and are used on the author's statement that both have approved it.
 
 ## Catalogue
 
 ![All items](docs/items.png)
 
-### Contractor Office
-
 | Item | Price |
 |---|---|
-| Office desk | €250 |
-| Office desk with computer | €400 |
+| Partner's desk | €900 |
+| Partner's desk with computer | €1100 |
 | Executive corner desk | €350 |
 | Reception counter | €600 |
-| Office chair | €75 |
+| Captain's chair | €350 |
 | Computer and monitor, desk height | €150 |
 | Laptop, desk height | €100 |
-| Filing cabinet | €100 |
-| Office bookcase | €120 |
+| Filing cabinet | €300 |
+| Library bookcase | €650 |
 | Storage cupboard | €150 |
 | Printer and stand | €90 |
 | Waste bin | €10 |
 | Radio base station, desk height | €120 |
 | Machine key board | €40 |
-
-### Contractor Meeting
-
-| Item | Price |
-|---|---|
 | Round conference table | €950 |
 | Round conference table with map | €1000 |
 | Meeting table, six seats | €350 |
 | Meeting table, eight seats | €450 |
+| Oval boardroom table | €2400 |
+| Oval boardroom table, in use | €2600 |
 | Eight-seat table with map | €500 |
 | Meeting room chair | €75 |
 | Freestanding whiteboard | €120 |
 | Wall-mounted television | €250 |
 | Noticeboard | €50 |
-| Large wall map | €50 |
+| Wall map of this farm area | €50 |
 | Wall job planner | €90 |
 | Weather screen | €90 |
-
-### Contractor Staff Room
-
-| Item | Price |
-|---|---|
-| L-shaped sofa | €750 |
-| Two-seater sofa | €300 |
-| Three-seater sofa | €400 |
-| Armchair | €180 |
+| Chesterfield sofa, L-shaped | €1500 |
+| Chesterfield sofa, 2 seat | €700 |
+| Chesterfield sofa, 3 seat | €950 |
+| Chesterfield armchair | €450 |
 | Coffee table | €80 |
 | Tractor tyre coffee table | €110 |
 | Side table | €40 |
 | Television stand | €100 |
 | Freestanding television | €300 |
 | Pool table | €600 |
-| Rug | €60 |
+| Pool cue stand | €120 |
+| Persian rug | €400 |
 | Staff lockers | €220 |
 | Hi-vis and boot rack | €90 |
-
-### Contractor Kitchen
-
-| Item | Price |
-|---|---|
 | Fitted kitchen | €1800 |
 | Refrigerator | €200 |
 | Cooker | €350 |
@@ -125,35 +138,32 @@ All models and pictures are generated by the scripts in this repository. No thir
 | Water cooler | €90 |
 | Dining table | €200 |
 | Dining chair | €40 |
-
-### Contractor Decor
-
-| Item | Price |
-|---|---|
-| Potted plant | €40 |
-| Wall clock | €15 |
-| Coat stand | €30 |
-| Wall pictures | €30 |
+| Plant in a brass pot | €90 |
+| Wall clock (game time) | €15 |
+| Coat stand with wax jacket | €120 |
+| Farm photographs, row of three | €120 |
+| Farm photographs, set of four | €150 |
+| Yard photographs | €150 |
+| Harvest photograph, large | €180 |
+| Company sign, your logo | €200 |
 | Fire extinguisher | €20 |
 | First aid cabinet | €25 |
-| Agricultural trophies | €50 |
-| Model tractor display | €50 |
+| Trophy cabinet | €550 |
+| Contracting award with model tractor | €50 |
 | Sign: Office | €15 |
 | Sign: Briefing | €15 |
 | Sign: Staff room | €15 |
 | Sign: Toilet | €10 |
 | Sign: Contracting | €40 |
-
-### Contractor Walls and new items
-
-| Item | Price |
-|---|---|
 | Wall divider, 2 m | €100 |
 | Wall divider, 1 m | €60 |
 | Wall divider with window | €140 |
 | Wall divider with doorway | €130 |
 | Low office screen | €70 |
 | Toilet cubicle | €500 |
+| Toilet room with door | €900 |
+| Washbasin with mirror | €180 |
+| Round table, real oak (sample) | €950 |
 | Panelled wall, 2 m | €260 |
 | Panelled wall, 1 m | €150 |
 | Panelled wall with window | €320 |
@@ -167,7 +177,5 @@ All models and pictures are generated by the scripts in this repository. No thir
 | Range cooker | €1400 |
 | Butler sink unit | €380 |
 | Cream fridge freezer | €450 |
-| Toilet | €150 |
 | Work trousers and boot rack | €90 |
-| Washbasin with mirror | €180 |
-
+| Toilet | €150 |

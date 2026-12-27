@@ -28,8 +28,8 @@ ITEMS={ # key: builder, name, price
  "bookcase":(dc.bookcase,"Library bookcase",650),"rug":(dc.rug,"Persian rug",400),"coatStand":(dc.coatstand,"Coat stand with wax jacket",120),
  "plant":(dc.plant,"Plant in a brass pot",90),"trophies":(dc.trophies,"Trophy cabinet",550),
  "wallPictures":(ga.set_one,"Farm photographs, row of three",120),"wallPicturesTwo":(ga.set_two,"Farm photographs, set of four",150),
- "wallPicturesYard":(ga.set_yard,"Cornhill yard photographs",150),
- "photoLarge":(ga.large,"Harvest photograph, large",180),"signCornhill":(ga.sign,"Cornhill company sign",200)}
+ "wallPicturesYard":(ga.set_yard,"Yard photographs",150),
+ "photoLarge":(ga.large,"Harvest photograph, large",180),"signCornhill":(ga.sign,"Company sign",200)}
 def smap(k):
     if k=="timber": return ("timber","tn",((0,0,0),0,.4))
     if k in TEX: return (k,None,((0,0,0),0,{"books":.45,"leaf":.45,"rug":1}.get(k,.55)))

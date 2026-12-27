@@ -255,7 +255,7 @@ def photo(n): return Image.open(f"../co10/photos/{n}.png").convert("RGB")
 def textures():
     def screen(w,h,bg): im=Image.new("RGB",(w,h),bg); return im,ImageDraw.Draw(im)
     T={}
-    im,d=screen(1024,600,(246,248,246)); d.rectangle([0,0,1024,64],fill=(34,86,56)); d.text((24,32),"Cornhill Job Planner",font=font("sans",30),fill=(255,255,255),anchor="lm")
+    im,d=screen(1024,600,(246,248,246)); d.rectangle([0,0,1024,64],fill=(34,86,56)); d.text((24,32),"Job Planner",font=font("sans",30),fill=(255,255,255),anchor="lm")
     for i,n in enumerate(("Jobs","Fields","Fleet","Staff","Invoices")): d.text((24,110+i*56),n,font=font("sans",26),fill=(40,70,50),anchor="lm")
     for r in range(8):
         y=90+r*60; d.line([(200,y),(1000,y)],fill=(200,206,200),width=2)
@@ -286,5 +286,5 @@ def textures():
         a=i*math.pi/30; r0=452 if i%5 else 424; d.line([(512+r0*math.sin(a),512-r0*math.cos(a)),(512+478*math.sin(a),512-478*math.cos(a))],fill=(20,20,20),width=6 if i%5==0 else 3)
     for i,n in enumerate(("XII","I","II","III","IV","V","VI","VII","VIII","IX","X","XI")):
         a=i*math.pi/6; d.text((512+350*math.sin(a),512-350*math.cos(a)),n,font=font("serif",78),fill=(20,20,20),anchor="mm")
-    d.text((512,360),"CORNHILL",font=font("serif",46),fill=(60,50,40),anchor="mm"); T["s_clock"]=grain(im,.05)
+    T["s_clock"]=grain(im,.05)
     return T

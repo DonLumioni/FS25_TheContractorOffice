@@ -152,12 +152,12 @@ def map_image():
     d.line(river,fill=(84,138,184),width=26,joint="curve"); d.line(river,fill=(146,190,220),width=14,joint="curve")
     for road,w in (([(0,1050),(420,960),(760,1010),(1180,860),(1500,900),(2048,720)],30),([(760,0),(820,420),(760,1010),(880,1365)],20),([(1180,860),(1260,520),(1640,300),(2048,260)],16)):
         d.line(road,fill=(120,90,60),width=w+6,joint="curve"); d.line(road,fill=(244,196,110),width=w,joint="curve")
-    for x,y,name in ((860,610,"Home Farm"),(1500,1010,"Bank Farm"),(430,420,"Cornhill"),(1620,470,"Mill Lane")):
+    for x,y,name in ((860,610,"Home Farm"),(1500,1010,"Bank Farm"),(430,420,"Top Farm"),(1620,470,"Mill Lane")):
         for _ in range(9): a,b=x+r.uniform(-46,46),y+r.uniform(-30,30); d.rectangle([a,b,a+r.uniform(16,34),b+r.uniform(12,22)],fill=(130,74,58),outline=(60,40,30))
         d.text((x,y+58),name,font=font("serif",40),fill=(20,20,20),anchor="mm",stroke_width=5,stroke_fill=(240,236,220))
     d.rectangle([20,20,W-20,H-20],outline=(60,60,50),width=6)
     d.rectangle([60,H-230,620,H-60],fill=(244,240,226),outline=(60,60,50),width=4)
-    d.text((340,H-185),"CORNHILL CONTRACTING",font=font("serif",36),fill=(30,60,40),anchor="mm")
+    d.text((340,H-185),"FARM CONTRACTORS",font=font("serif",36),fill=(30,60,40),anchor="mm")
     d.line([(90,H-125),(160,H-125)],fill=(196,40,36),width=10); d.text((180,H-125),"Our fields",font=font("plain",32),fill=(20,20,20),anchor="lm")
     d.line([(400,H-125),(470,H-125)],fill=(84,138,184),width=14); d.text((490,H-125),"River",font=font("plain",32),fill=(20,20,20),anchor="lm")
     d.polygon([(1950,80),(1920,170),(1950,148),(1980,170)],fill=(30,30,30)); d.text((1950,205),"N",font=font("serif",44),fill=(30,30,30),anchor="mm")
