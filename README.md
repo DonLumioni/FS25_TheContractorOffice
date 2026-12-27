@@ -2,11 +2,13 @@
 
 ![Logo](docs/logo.png)
 
-Office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC): 95 items in one construction tab, **The Contractor Office**. It is a compatible add-on for The Contractor by Ozz, released with his OK. It does not modify or include that mod. Publisher: DonLumioni.
+Office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC): 99 items in one construction tab, **The Contractor Office**. It is a compatible add-on for The Contractor by Ozz, released with his OK. It does not modify or include that mod. Publisher: DonLumioni.
 
-**Version 0.1.9 (0.1.9.4 in game), still in development.**
+**Version 0.1.10 (0.1.10.0 in game), still in development.**
 
 ![Boardroom](docs/screens/1_boardroom.jpg)
+
+![Computer desk with live monitors](docs/screens/7_computer_desk.jpg)
 
 ![Staff room](docs/screens/4_staff_room.jpg)
 
@@ -20,6 +22,11 @@ With The Contractor installed, the office shows your own company:
 
 - **Your logo** on the company sign, computers, wall clock, hi-vis jackets, mugs and coasters. If you haven't set one, a generic "Farm Contractors" badge is used.
 - **Your company name** on the contracting award, the trophy cabinet plaque and the mechanic's report.
+- **Your jobs**, with the day each is due and who is on it, on the freestanding whiteboard, the wall job board (a sticky note for each job, a column for each day) and the computer desk.
+- **Your supplies** in stock on the supplies screen and the computer desk.
+- **Your workshop stores** on the storekeeper's screen and the computer desk: consumables and spare parts for Advanced Damage System, if you use it.
+- **Your finances and overheads** on the two monitors of the finance desk.
+- **Desk computers and the laptop** show all of these in turn, changing every five minutes.
 - **Your staff** on the locker name tags: the first three permanent workers. A tag stays blank if you have fewer.
 
 These work with or without it:
@@ -27,8 +34,13 @@ These work with or without it:
 - **Your land** is highlighted on the wall map and the map tables, and changes when you buy or sell. Every field has its number: a green label if you own it, a cream one if you don't.
 - **The game's weather** is on the weather screen (today) and the wall television (the days ahead).
 - **The clock** shows game time.
+- **The televisions** show another picture every hour of the game.
 
 ![Field numbers on the maps, example](docs/map_numbers.png)
+
+![Finance desk](docs/screens/8_finance_desk.jpg)
+
+![Job board](docs/screens/10_job_board.jpg)
 
 ![Boardroom table in use](docs/screens/2_boardroom_table.jpg)
 
@@ -38,11 +50,11 @@ These work with or without it:
 
 ![Staff lockers](docs/screens/6_staff_lockers.jpg)
 
-![Contracting award](docs/award.png)
+![Contracting award](docs/screens/9_contracting_award.jpg)
 
 ![Chesterfields](docs/chesterfield.png)
 
-The pictures are computer renders of the mod's models, not in-game screenshots, with made-up company and staff names. The floor is not part of the mod. Sofas, wooden furniture, kitchen units, the pool table and the cue stand have colour choices.
+The pictures are computer renders of the mod's models, not in-game screenshots, with made-up company, staff, jobs and figures. The floor is not part of the mod. Sofas, wooden furniture, kitchen units, the pool table and the cue stand have colour choices.
 
 ## Things you can use
 
@@ -57,10 +69,13 @@ Walk up to an item with a floating icon and press the key shown:
 - Chairs and sofas are decoration only. Staff sit on The Contractor's own seat markers, which bring their own chairs.
 - Desk-height items (computer, laptop, radio) may not be placeable over a desk; untested.
 - No lights: use a lighting mod. Appliances do not work.
-- Names on the job board, noticeboard, whiteboard and paperwork are made up.
+- Names on the noticeboard and paperwork are made up.
+- The live lists read The Contractor's own data. If a new version of that mod changes it, a board shows a message until this mod is updated.
 
 ## Version history
 
+- 0.1.10.0: the desk computers and the laptop change every five minutes between live lists from The Contractor.
+- 0.1.9.5 to 0.1.9.9: real jobs on the whiteboard and the wall job board; new supplies screen, storekeeper's screen, computer desk with three monitors and finance desk with two; television pictures change every hour; plaque higher and with swirls on the contracting award; trophy cabinet with another shelf, a forage harvester, a baler, a combine and a direct seeder.
 - 0.1.9.4: floating icons at the furniture you can use; the tractor on the contracting award starts up.
 - 0.1.9.0 to 0.1.9.3: change clothes at the lockers and other clothes furniture; workshop shortcut at the machine key board.
 - 0.1.8.1: field numbers on all the maps; real staff names on the lockers; papers on the boardroom table no longer flicker.
@@ -88,7 +103,7 @@ Walk up to an item with a floating icon and press the key shown:
 
 ## Building from source
 
-The scripts need Python with Pillow and NumPy, and GIANTS' `i3dConverter.exe` (from the FS25 Blender exporter download; not included here). Each version is layered on the converted models of the one before, in this order: `build.py`, `proto.py` (0.0.5.0), `upd.py` with `wood.py` (0.0.6.0), `logo.py` and `update.py` (0.0.7.0), `colours.py` (0.0.8.0), `chesterfield_build.py` with `chesterfield.py` (0.0.9.0), `models_0.0.12`, `source_0.1.8`. They are here for reference: they use helpers and photos from earlier build folders, so they will not run from this repository unchanged. The Lua scripts in the finished mod are in `source_0.1.8/scripts`.
+The scripts need Python with Pillow and NumPy, and GIANTS' `i3dConverter.exe` (from the FS25 Blender exporter download; not included here). Each version is layered on the converted models of the one before, in this order: `build.py`, `proto.py` (0.0.5.0), `upd.py` with `wood.py` (0.0.6.0), `logo.py` and `update.py` (0.0.7.0), `colours.py` (0.0.8.0), `chesterfield_build.py` with `chesterfield.py` (0.0.9.0), `models_0.0.12`, `source_0.1.8`, `source_0.1.9`, `source_0.1.10`. They are here for reference: they use helpers and photos from earlier build folders, so they will not run from this repository unchanged. The Lua scripts in the finished mod are in `source_0.1.8/scripts`, `source_0.1.9` and `source_0.1.10`; the newest folder has the current one.
 
 ## Assets and licensing
 
