@@ -2,7 +2,7 @@
 
 ![Logo](docs/logo.png)
 
-Office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC): 66 items in one construction tab, **The Contractors Furniture**. It was called The Contractor Office until 0.1.22.0, and its file is still `FS25_TheContractorOffice.zip`, because saves find the placed furniture by that name. It is a compatible add-on for The Contractor by Ozz, released with his OK. It does not modify or include that mod. Publisher: DonLumioni.
+Office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC): 66 items in one construction tab, **The Contractors Furniture**. It was called The Contractor Office until 0.1.22.0. It is a compatible add-on for The Contractor by Ozz, released with his OK. It does not modify or include that mod. Publisher: DonLumioni.
 
 **Version 0.1.22.0, still in development.** The offices and other buildings are now in [The Contractors Yard](https://github.com/DonLumioni/FS25_TheContractorsYard).
 
@@ -14,7 +14,9 @@ Office, meeting room, staff room, kitchen and washroom furniture for Farming Sim
 
 ## Install
 
-Download `FS25_TheContractorOffice.zip` from the [releases page](https://github.com/DonLumioni/FS25_TheContractorsOffice/releases) and copy it into your FS25 `mods` folder. Don't unzip it. If you had an earlier version, replace it; items you have already placed stay where they are.
+Download `FS25_TheContractorsFurniture.zip` from the [releases page](https://github.com/DonLumioni/FS25_TheContractorsFurniture/releases) and copy it into your FS25 `mods` folder. Don't unzip or rename it.
+
+If you had The Contractor Office: back up your save, delete the old `FS25_TheContractorOffice.zip`, and switch on The Contractors Furniture in your save. The mod finds the items you placed under the old name (`scripts/OfficeRename.lua`). Check that everything is there before you save.
 
 ## Buildings and clothes
 
@@ -74,7 +76,7 @@ Walk up to an item with a floating icon and press the key shown:
 - **Open the workshop** at the machine key board, with all your farm's machines in it, wherever they are parked. With Advanced Damage System and a workshop of your own, it opens that mod's workshop management instead.
 - **Start the tractor** on the contracting award: it starts, revs twice and stops, with the game's own engine sound. In multiplayer only the person who pressed the key hears it.
 - **Workshop tab**: the same workshop list is also a tab in the shop menu.
-- **Change the TV channel**: each press goes to the next channel, then off. For the channel "Your own pictures", put .png or .dds files in `modSettings/FS25_TheContractorOffice/tv` in your FarmingSimulator2025 folder. The mod makes that folder. It shows up to 60 pictures, and in multiplayer each player sees their own.
+- **Change the TV channel**: each press goes to the next channel, then off. For the channel "Your own pictures", put .png or .dds files in `modSettings/FS25_TheContractorsFurniture/tv` in your FarmingSimulator2025 folder. The mod makes that folder. It shows up to 60 pictures, and in multiplayer each player sees their own.
 - **Make a brew** at the coffee machine or the range cooker.
 - **Light the log burner** and put it out again.
 - **Listen to the radio**: the game's own radio plays from the set on the desk.
@@ -90,7 +92,7 @@ Walk up to an item with a floating icon and press the key shown:
 
 ## Version history
 
-- 0.1.22.0: renamed The Contractors Furniture; the ten buildings moved to The Contractors Yard, and the ones already placed stay; the log burner also smokes from the Yard's chill-out building.
+- 0.1.22.0: renamed The Contractors Furniture, including the zip, and old saves find their items; the ten buildings moved to The Contractors Yard, and the ones already placed stay; the log burner also smokes from the Yard's chill-out building.
 - 0.1.21.0: a TV channel for your own pictures.
 - 0.1.20.0: realistic waxed jacket on the coat stand and pegs; make a brew on the range cooker; TV channels with rotating photos; lamps that glow when the lights are on; backs on the boards, clock and pictures; radio remade.
 - 0.1.19.0: a tidier shop with 76 items. The ones taken out are still in the mod, so anything already placed stays. One door sign with a choice of wording.

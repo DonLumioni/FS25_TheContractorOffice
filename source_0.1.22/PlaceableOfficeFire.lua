@@ -11,7 +11,7 @@ PlaceableOfficeFire.DISTANCE = 30       -- metres
 PlaceableOfficeFire.FLUE_DISTANCE = 90
 PlaceableOfficeFire.REACH = 2.2         -- from where it can be lit
 -- where the building's pipe ends, in the building's own metres
-PlaceableOfficeFire.FLUES = { ["/FS25_TheContractorOffice/xml/chillOut.xml"] = { 1.28, 5.81, -3.41 }, ["/FS25_TheContractorsYard/xml/chillOut.xml"] = { 1.28, 5.81, -3.41 } }
+PlaceableOfficeFire.FLUES = { ["/FS25_TheContractorsFurniture/xml/chillOut.xml"] = { 1.28, 5.81, -3.41 }, ["/FS25_TheContractorsYard/xml/chillOut.xml"] = { 1.28, 5.81, -3.41 } }
 
 function PlaceableOfficeFire.prerequisitesPresent(specializations)
     return true
@@ -30,6 +30,7 @@ end
 
 function PlaceableOfficeFire.registerSavegameXMLPaths(schema, basePath)
     schema:register(XMLValueType.BOOL, basePath .. "#isOut", "The fire is out", false)
+    OfficeRename.registerOldPath(schema, XMLValueType.BOOL, basePath, "#isOut", "The fire is out, saved under the mod's old name")
 end
 
 function PlaceableOfficeFire.registerFunctions(placeableType)
@@ -163,6 +164,7 @@ function PlaceableOfficeFire:saveToXMLFile(xmlFile, key, usedModNames)
 end
 
 function PlaceableOfficeFire:loadFromXMLFile(xmlFile, key)
+    key = OfficeRename.getSavedKey(xmlFile, key)
     self.officeFireIsLit = not xmlFile:getValue(key .. "#isOut", false)
     PlaceableOfficeFire.showState(self)
 end

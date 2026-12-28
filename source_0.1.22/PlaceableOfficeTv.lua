@@ -17,7 +17,7 @@ PlaceableOfficeTv.EXTENSIONS = { dds = true, png = true }
 PlaceableOfficeTv.OVERLAY = "i3d/officeOverlay.i3d"
 PlaceableOfficeTv.OVERLAY_SHAPE = 2
 PlaceableOfficeTv.README = [==[
-THE CONTRACTOR OFFICE - YOUR OWN PICTURES ON THE TELEVISIONS
+THE CONTRACTORS FURNITURE - YOUR OWN PICTURES ON THE TELEVISIONS
 
 Put your pictures in this folder as .png or .dds files, with any names.
 Screenshots from the game are .png files already. Pictures from a phone or a
@@ -47,6 +47,7 @@ end
 
 function PlaceableOfficeTv.registerSavegameXMLPaths(schema, basePath)
     schema:register(XMLValueType.INT, basePath .. "#channel", "The channel it is on, 0 for off", 1)
+    OfficeRename.registerOldPath(schema, XMLValueType.INT, basePath, "#channel", "The channel, saved under the mod's old name")
 end
 
 function PlaceableOfficeTv.registerFunctions(placeableType)
@@ -196,6 +197,7 @@ function PlaceableOfficeTv:saveToXMLFile(xmlFile, key, usedModNames)
 end
 
 function PlaceableOfficeTv:loadFromXMLFile(xmlFile, key)
+    key = OfficeRename.getSavedKey(xmlFile, key)
     local tv = self.officeTv
     if tv ~= nil then
         tv.channel = math.max(0, math.min(#tv.channels, xmlFile:getValue(key .. "#channel", 1)))

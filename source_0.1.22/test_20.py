@@ -14,7 +14,7 @@ for k in "officeBuilding officeMedium officeSmall shedOfficeSmall shedOfficeLarg
 print("lamps and markers ok")
 L, g = T.game(mod, tc); ev = L.eval
 chan = [(a, 'hasForecast' in b or ('own' if 'isOwn' in b else False), re.findall(r'filename="([^"]+)"', c)) for a, b, c in re.findall(r'<channel name="([^"]+)"([^>]*)>(.*?)</channel>', rd("xml/wallTv.xml"), re.S)]; g.chan = L.table_from([L.table(name=a, fc=b is True, own=b == "own", pics=L.table_from(c)) for a, b, c in chan])
-L.execute(rd("scripts/OfficeSwitch.lua")) if ev("OfficeSwitch==nil") else None; L.execute(rd("scripts/PlaceableOfficeTv.lua"))
+L.execute(rd("scripts/OfficeSwitch.lua")) if ev("OfficeSwitch==nil") else None; L.execute("NetworkUtil=NetworkUtil or {} g_currentModName=\"FS25_TheContractorsFurniture\""); L.execute(rd("scripts/OfficeRename.lua")); L.execute(rd("scripts/PlaceableOfficeTv.lua"))
 L.execute('''g_time=0 shown={} vis={} function setVisibility(n,v) vis[n]=v end function getMaterial() return 1 end function setMaterialDiffuseMapFromFile(m,f,...) return f end function setMaterial(n,f) shown[#shown+1]=f end Utils=Utils or {} Utils.getFilename=function(f,b) return b..f,true end
 sent=0 OfficeSwitchEvent.send=function(_,_,no) if not no then sent=sent+1 end end near=2
 OfficeSwitch.new=function(p,reach,text,press) return {getPlayerDistance=function() return near end,text=text,press=press,delete=function() gone=true end} end

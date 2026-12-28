@@ -30,8 +30,8 @@ for m in (FUR, YARD):
     print(os.path.basename(m), "items", len(listed(m)), "in the shop", len(shown(m)), "| files named", n, "| nodes", nodes)
 # the Furniture mod: the same items as before, only the ten taken out of the shop, and nothing else changed
 assert listed(OLD) == listed(FUR) and set(shown(OLD)) - set(shown(FUR)) == {f"xml/{k}.xml" for k in ten} and set(shown(FUR)) < set(shown(OLD))
-a = {os.path.relpath(os.path.join(r, f), OLD) for r, _, fs in os.walk(OLD) for f in fs}; b = {os.path.relpath(os.path.join(r, f), FUR) for r, _, fs in os.walk(FUR) for f in fs}; assert a == b
-assert {p for p in a if not filecmp.cmp(f"{OLD}/{p}", f"{FUR}/{p}", False)} == {f"xml/{k}.xml" for k in ten} | {"modDesc.xml", "scripts/PlaceableOfficeFire.lua"}
+a = {os.path.relpath(os.path.join(r, f), OLD) for r, _, fs in os.walk(OLD) for f in fs}; b = {os.path.relpath(os.path.join(r, f), FUR) for r, _, fs in os.walk(FUR) for f in fs}; assert b - a == {"scripts/OfficeRename.lua"} and not a - b
+assert {p for p in a if not filecmp.cmp(f"{OLD}/{p}", f"{FUR}/{p}", False)} == {f"xml/{k}.xml" for k in ten} | {"modDesc.xml", "scripts/PlaceableOfficeFire.lua", "scripts/PlaceableOfficeSeat.lua", "scripts/PlaceableOfficeTv.lua", "images/art/tvo_help.dds"}
 # the Yard: the same buildings, the same price when furnished, and every piece is an item of the Furniture mod
 assert set(shown(YARD)) == {f"xml/{k}.xml" for k in ten}
 for k in ten:
@@ -55,10 +55,30 @@ print("customise choices:", *sorted(L.globals().types))
 for tag in set(re.findall(r"<(\w+)Configurations", "".join(rd(YARD, p) for p in listed(YARD)))): assert L.globals().types[tag] is not None, tag
 # "Furnished" can only be picked with the Furniture mod
 L.execute('''c=types.yardFurniture a={{},{}} c.postLoad(1,"","","",true,a,{},"") assert(a[1].isSelectable==false and a[2].isSelectable==nil)
-g_modIsLoaded.FS25_TheContractorOffice=true g_modNameToDirectory.FS25_TheContractorOffice="f/" a={{},{}} c.postLoad(1,"","","",true,a,{},"") assert(a[1].isSelectable==nil)''')
+g_modIsLoaded.FS25_TheContractorsFurniture=true g_modNameToDirectory.FS25_TheContractorsFurniture="f/" a={{},{}} c.postLoad(1,"","","",true,a,{},"") assert(a[1].isSelectable==nil)''')
 # the log burner finds the pipe in both chill-out buildings
 fire = rd(FUR, "scripts/PlaceableOfficeFire.lua"); L.execute(re.search(r"PlaceableOfficeFire = \{\}", fire)[0] + "\n" + re.search(r"PlaceableOfficeFire\.FLUES = .*", fire)[0] + "\n" + re.search(r"local function findFlue.*?\nend\n", fire, re.S)[0].replace("local ", "", 1))
 L.execute('''getWorldTranslation=function(n) return n[1],n[2],n[3] end localToWorld=function(n,x,y,z) return n[1]+x,n[2]+y,n[3]+z end
 function try(file) g_currentMission={placeableSystem={placeables={{configFileName=file,rootNode={10,0,20}}}}} return findFlue({rootNode={11.28,0,16.64},baseDirectory="C:/mods/FS25_TheContractorOffice/"}) end
-assert(try("C:/mods/FS25_TheContractorOffice/xml/chillOut.xml")) assert(try("C:/mods/FS25_TheContractorsYard/xml/chillOut.xml")) assert(not try("C:/mods/FS25_Other/xml/chillOut.xml"))''')
+assert(try("C:/mods/FS25_TheContractorsFurniture/xml/chillOut.xml")) assert(try("C:/mods/FS25_TheContractorsYard/xml/chillOut.xml")) assert(not try("C:/mods/FS25_Other/xml/chillOut.xml"))''')
+# a save from before the new name: every item of the last release is found, and what the TV, the fire and the seats kept is read
+R = LuaRuntime(); g = R.globals(); g.g_currentModName = "FS25_TheContractorsFurniture"
+R.execute('g_modIsLoaded={FS25_TheContractorsFurniture=true} NetworkUtil={convertFromNetworkFilename=function(f) return (f:gsub("^%$moddir%$","mods/")) end}')
+R.execute(rd(FUR, "scripts/OfficeRename.lua")); conv = R.eval("NetworkUtil.convertFromNetworkFilename")
+for p in listed(OLD):
+    assert conv("$moddir$FS25_TheContractorOffice/" + p) == "mods/FS25_TheContractorsFurniture/" + p == conv("$moddir$FS25_TheContractorsFurniture/" + p) and p in listed(FUR)
+for q in ("$moddir$FS25_TheContractor/xml/a.xml", "$moddir$FS25_TheContractorOfficeX/a.xml", "data/a.xml"): assert conv(q) == q.replace("$moddir$", "mods/")
+g.g_modIsLoaded["FS25_TheContractorOffice"] = True; assert conv("$moddir$FS25_TheContractorOffice/xml/rug.xml") == "mods/FS25_TheContractorOffice/xml/rug.xml"; g.g_modIsLoaded["FS25_TheContractorOffice"] = None
+R.execute('''XMLValueType={INT=1,BOOL=2} reg={} schema={register=function(_,t,p) assert(not reg[p]) reg[p]=t end}
+function xml(t) return {getValue=function(_,k,d) assert(reg[k:gsub("%(%d+%)","(?)")],k) if t[k]~=nil then return t[k] end return d end,getInt=function(_,k) return t[k] end,hasProperty=function(_,k) for q in pairs(t) do if q:sub(1,#k)==k then return true end end return false end} end''')
+src = {n: rd(FUR, f"scripts/PlaceableOffice{n}.lua") for n in ("Fire", "Tv", "Seat")}
+fn = lambda n, f: re.search(rf"function PlaceableOffice{n}[.:]{f}\(.*?\nend\n", src[n], re.S)[0]
+R.execute("PlaceableOfficeFire={showState=function() end} PlaceableOfficeTv={} PlaceableOfficeSeat={setStaffIds=function(s,t) s.ids=t end}\n" + "".join(fn(n, f) for n, f in (("Fire", "registerSavegameXMLPaths"), ("Tv", "registerSavegameXMLPaths"), ("Fire", "loadFromXMLFile"), ("Tv", "loadFromXMLFile"), ("Seat", "loadFromXMLFile"))))
+for mod in ("FS25_TheContractorOffice", "FS25_TheContractorsFurniture"):
+    R.execute(f'''reg={{}} PlaceableOfficeFire.registerSavegameXMLPaths(schema,"placeables.placeable(?).FS25_TheContractorsFurniture.officeFire") PlaceableOfficeTv.registerSavegameXMLPaths(schema,"placeables.placeable(?).FS25_TheContractorsFurniture.officeTv")
+local at,now="placeables.placeable(3).{mod}.","placeables.placeable(3).FS25_TheContractorsFurniture."
+local fire={{}} PlaceableOfficeFire.loadFromXMLFile(fire,xml({{[at.."officeFire#isOut"]=true}}),now.."officeFire") assert(fire.officeFireIsLit==false) PlaceableOfficeFire.loadFromXMLFile(fire,xml({{}}),now.."officeFire") assert(fire.officeFireIsLit)
+local tv={{officeTv={{channels={{1,2,3,4}}}},updateOfficeTv=function() end}} PlaceableOfficeTv.loadFromXMLFile(tv,xml({{[at.."officeTv#channel"]=3}}),now.."officeTv") assert(tv.officeTv.channel==3) PlaceableOfficeTv.loadFromXMLFile(tv,xml({{}}),now.."officeTv") assert(tv.officeTv.channel==1)
+local seat={{}} PlaceableOfficeSeat.loadFromXMLFile(seat,xml({{[at.."officeSeat.staff(0)#id"]=7,[at.."officeSeat.staff(1)#id"]=9}}),now.."officeSeat") assert(#seat.ids==2 and seat.ids[2]==9)''')
+print("old saves ok:", len(listed(OLD)), "items found under the new name")
 print("split ok")
