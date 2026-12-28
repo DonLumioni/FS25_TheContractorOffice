@@ -1,12 +1,10 @@
-# The Contractor Office (FS25)
+# The Contractors Furniture (FS25)
 
 ![Logo](docs/logo.png)
 
-Offices, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC): 76 items in one construction tab, **The Contractor Office**. It is a compatible add-on for The Contractor by Ozz, released with his OK. It does not modify or include that mod. Publisher: DonLumioni.
+Office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC): 66 items in one construction tab, **The Contractors Furniture**. It was called The Contractor Office until 0.1.22.0, and its file is still `FS25_TheContractorOffice.zip`, because saves find the placed furniture by that name. It is a compatible add-on for The Contractor by Ozz, released with his OK. It does not modify or include that mod. Publisher: DonLumioni.
 
-**Version 0.1.20 (0.1.20.0 in game), still in development.**
-
-![Furnished offices](docs/screens/11_furnished_offices.jpg)
+**Version 0.1.22.0, still in development.** The offices and other buildings are now in [The Contractors Yard](https://github.com/DonLumioni/FS25_TheContractorsYard).
 
 ![Boardroom](docs/screens/1_boardroom.jpg)
 
@@ -16,19 +14,14 @@ Offices, meeting room, staff room, kitchen and washroom furniture for Farming Si
 
 ## Install
 
-Download `FS25_TheContractorOffice.zip` from the [releases page](https://github.com/DonLumioni/FS25_TheContractorOffice/releases) and copy it into your FS25 `mods` folder. Don't unzip it. If you had an earlier version, replace it; items you have already placed stay where they are.
+Download `FS25_TheContractorOffice.zip` from the [releases page](https://github.com/DonLumioni/FS25_TheContractorsOffice/releases) and copy it into your FS25 `mods` folder. Don't unzip it. If you had an earlier version, replace it; items you have already placed stay where they are.
 
-## Offices to place
+## Buildings and clothes
 
-- **Large empty office, and small and medium furnished offices**, with doors, lights and your company name over the porch. The furnished ones arrive with their furniture, which you can move or sell piece by piece. Seven outside wall finishes to choose from.
-- **Offices and a boot room for inside a shed**, and **open-plan offices** without a roof, for standing inside a big workshop.
-- **Chill-out building**, with a pool table, sofas, trophy cabinet and a log burner, and an open version for inside a shed.
+- **[The Contractors Yard](https://github.com/DonLumioni/FS25_TheContractorsYard)** has the offices, the chill-out building and the boot room. With both mods on, a building can come with its furniture from this mod.
+- **[The Contractor Wardrobe](https://github.com/DonLumioni/FS25_TheContractorsWardrobe)** has branded workwear.
 
-![Offices for inside a shed](docs/screens/12_offices_for_a_shed.jpg)
-
-![Open-plan office](docs/screens/13_open_plan_office.jpg)
-
-![Chill-out building](docs/screens/14_chill_out_building.jpg)
+Neither is required. Offices you placed with an earlier version of this mod stay where they are: they are still in it, only no longer in its shop.
 
 ![Lounge and log burner](docs/screens/15_lounge_and_log_burner.jpg)
 
@@ -51,7 +44,7 @@ These work with or without it:
 - **Your land** is highlighted on the wall map and the map tables, and changes when you buy or sell. Every field has its number: a green label if you own it, a cream one if you don't.
 - **The game's weather** is on the weather screen (today) and the wall television (the days ahead).
 - **The clock** shows game time.
-- **The televisions** have channels: farm photos that take turns, the forecast, and farming today.
+- **The televisions** have channels: farm photos that take turns, the forecast, farming today and your own pictures.
 
 ![Field numbers on the maps, example](docs/map_numbers.png)
 
@@ -81,7 +74,7 @@ Walk up to an item with a floating icon and press the key shown:
 - **Open the workshop** at the machine key board, with all your farm's machines in it, wherever they are parked. With Advanced Damage System and a workshop of your own, it opens that mod's workshop management instead.
 - **Start the tractor** on the contracting award: it starts, revs twice and stops, with the game's own engine sound. In multiplayer only the person who pressed the key hears it.
 - **Workshop tab**: the same workshop list is also a tab in the shop menu.
-- **Change the TV channel**: each press goes to the next channel, then off.
+- **Change the TV channel**: each press goes to the next channel, then off. For the channel "Your own pictures", put .png or .dds files in `modSettings/FS25_TheContractorOffice/tv` in your FarmingSimulator2025 folder. The mod makes that folder. It shows up to 60 pictures, and in multiplayer each player sees their own.
 - **Make a brew** at the coffee machine or the range cooker.
 - **Light the log burner** and put it out again.
 - **Listen to the radio**: the game's own radio plays from the set on the desk.
@@ -91,12 +84,14 @@ Walk up to an item with a floating icon and press the key shown:
 ## Known limitations
 
 - Desk-height items (computer, laptop, radio) may not be placeable over a desk; untested.
-- The lights are part of the offices. Appliances other than the ones above do not work.
+- Appliances other than the ones above do not work.
 - Names on the noticeboard and paperwork are made up.
 - The live lists read The Contractor's own data. If a new version of that mod changes it, a board shows a message until this mod is updated.
 
 ## Version history
 
+- 0.1.22.0: renamed The Contractors Furniture; the ten buildings moved to The Contractors Yard, and the ones already placed stay; the log burner also smokes from the Yard's chill-out building.
+- 0.1.21.0: a TV channel for your own pictures.
 - 0.1.20.0: realistic waxed jacket on the coat stand and pegs; make a brew on the range cooker; TV channels with rotating photos; lamps that glow when the lights are on; backs on the boards, clock and pictures; radio remade.
 - 0.1.19.0: a tidier shop with 76 items. The ones taken out are still in the mod, so anything already placed stays. One door sign with a choice of wording.
 - 0.1.18.0: log burner on and off, with sound; make a brew at the coffee machine; certificates wall; dartboard.
@@ -132,7 +127,7 @@ Walk up to an item with a floating icon and press the key shown:
 
 ## Building from source
 
-The scripts need Python with Pillow and NumPy, and GIANTS' `i3dConverter.exe` (from the FS25 Blender exporter download; not included here). Each version is layered on the converted models of the one before, in this order: `build.py`, `proto.py` (0.0.5.0), `upd.py` with `wood.py` (0.0.6.0), `logo.py` and `update.py` (0.0.7.0), `colours.py` (0.0.8.0), `chesterfield_build.py` with `chesterfield.py` (0.0.9.0), `models_0.0.12`, `source_0.1.8`, `source_0.1.9`, `source_0.1.10`, `source_0.1.20`. They are here for reference: they use helpers and photos from earlier build folders, so they will not run from this repository unchanged. The Lua scripts in the finished mod are in `source_0.1.8/scripts`, `source_0.1.9`, `source_0.1.10` and `source_0.1.20`; the newest folder has the current one.
+The scripts need Python with Pillow and NumPy, and GIANTS' `i3dConverter.exe` (from the FS25 Blender exporter download; not included here). Each version is layered on the converted models of the one before, in this order: `build.py`, `proto.py` (0.0.5.0), `upd.py` with `wood.py` (0.0.6.0), `logo.py` and `update.py` (0.0.7.0), `colours.py` (0.0.8.0), `chesterfield_build.py` with `chesterfield.py` (0.0.9.0), `models_0.0.12`, `source_0.1.8`, `source_0.1.9`, `source_0.1.10`, `source_0.1.20`, `source_0.1.22`. They are here for reference: they use helpers and photos from earlier build folders, so they will not run from this repository unchanged. The Lua scripts in the finished mod are in `source_0.1.8/scripts`, `source_0.1.9`, `source_0.1.10`, `source_0.1.20` and `source_0.1.22`; the newest folder has the current one.
 
 ## Assets and licensing
 
@@ -140,21 +135,11 @@ The models are generated by the scripts in this repository. No third-party mod a
 
 ## Catalogue
 
-![All items](docs/items.png)
+![All items](docs/items_0.1.22.png)
 
 | Item | Price |
 |---|---|
 | Door sign | €15 |
-| Large empty office | €85000 |
-| Medium furnished office | €74500 |
-| Small furnished office | €41500 |
-| Small furnished office for inside a shed | €10000 |
-| Large furnished office for inside a shed | €17500 |
-| Medium open-plan office | €15500 |
-| Large open-plan office | €26000 |
-| Chill-out building | €75500 |
-| Open chill-out area for inside a shed | €17000 |
-| Boot room for inside a shed | €7500 |
 | Log burner | €850 |
 | Staff profile sideboard | €750 |
 | Holiday and training planner | €180 |
