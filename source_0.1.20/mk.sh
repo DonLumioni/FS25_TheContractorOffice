@@ -1,0 +1,4 @@
+# Builds the offices on the finished 0.1.11.0 in office/, into new/office
+cd "$(dirname "$0")"; rm -rf new/office new/text; mkdir -p new/text; cp -r office new/office
+python3 buildings.py /home/user/donlumioni/fs25_thecontractoroffice new/office || exit 1
+K="markerTv coatStand rangeCooker radioBase doorSign markerMusic markerFire markerBrew coffeeStation toolChest workBench oilStore partsCounter certificateWall dartBoard jukebox staffPlanner clockingIn coatPegs bootDrier firePit barbecue tyreTableLarge tyreTableSmall hayBaleSeat picnicBench yardSign shedBootRoom officeBuilding officeMedium officeSmall shedOfficeSmall shedOfficeLarge openOfficeMedium openOfficeLarge chillOut openChill logBurner staffSideboard"; for k in $K; do cp new/office/i3d/$k.i3d new/text/; done; set -- $K; bash ../cv/conv.sh new/office "${@:1:9}" & bash ../cv/conv.sh new/office "${@:10:12}" & bash ../cv/conv.sh new/office "${@:22}"; wait

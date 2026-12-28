@@ -1,0 +1,3 @@
+cd "$(dirname "$0")"; T=$(mktemp -d)
+python3 test_building.py new/office new/text new/sizes.json > $T/1 2>&1 & python3 test_furnished.py new/office > $T/2 2>&1 & python3 test_seats.py new/office /home/user/ozz/tc > $T/3 2>&1 & python3 test_radio.py new/office > $T/4 2>&1 & (cd new && python3 ../../bd/check_office.py) > $T/5 2>&1 & python3 test_tab.py > $T/6 2>&1 & python3 test_team.py new/office /home/user/ozz/tc > $T/7 2>&1 & python3 test_new.py new/office /home/user/ozz/tc > $T/9 2>&1 & wait
+(python3 test_staff.py new/office > $T/8 2>&1); cat $T/1 | cut -c1-600; tail -n 3 $T/2 $T/3 $T/4 $T/6 $T/7 $T/8 $T/9; tail -n 1 $T/5 | sed 's/| new files.*| exe/| exe/'

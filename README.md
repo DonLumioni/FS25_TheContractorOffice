@@ -2,9 +2,11 @@
 
 ![Logo](docs/logo.png)
 
-Office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC): 99 items in one construction tab, **The Contractor Office**. It is a compatible add-on for The Contractor by Ozz, released with his OK. It does not modify or include that mod. Publisher: DonLumioni.
+Offices, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC): 76 items in one construction tab, **The Contractor Office**. It is a compatible add-on for The Contractor by Ozz, released with his OK. It does not modify or include that mod. Publisher: DonLumioni.
 
-**Version 0.1.10 (0.1.10.0 in game), still in development.**
+**Version 0.1.20 (0.1.20.0 in game), still in development.**
+
+![Furnished offices](docs/screens/11_furnished_offices.jpg)
 
 ![Boardroom](docs/screens/1_boardroom.jpg)
 
@@ -14,7 +16,21 @@ Office, meeting room, staff room, kitchen and washroom furniture for Farming Sim
 
 ## Install
 
-Copy `FS25_TheContractorOffice.zip` into your FS25 `mods` folder. Don't unzip it. If you had an earlier version, replace it; items you have already placed stay where they are.
+Download `FS25_TheContractorOffice.zip` from the [releases page](https://github.com/DonLumioni/FS25_TheContractorOffice/releases) and copy it into your FS25 `mods` folder. Don't unzip it. If you had an earlier version, replace it; items you have already placed stay where they are.
+
+## Offices to place
+
+- **Large empty office, and small and medium furnished offices**, with doors, lights and your company name over the porch. The furnished ones arrive with their furniture, which you can move or sell piece by piece. Seven outside wall finishes to choose from.
+- **Offices and a boot room for inside a shed**, and **open-plan offices** without a roof, for standing inside a big workshop.
+- **Chill-out building**, with a pool table, sofas, trophy cabinet and a log burner, and an open version for inside a shed.
+
+![Offices for inside a shed](docs/screens/12_offices_for_a_shed.jpg)
+
+![Open-plan office](docs/screens/13_open_plan_office.jpg)
+
+![Chill-out building](docs/screens/14_chill_out_building.jpg)
+
+![Lounge and log burner](docs/screens/15_lounge_and_log_burner.jpg)
 
 ## It uses your own game
 
@@ -27,14 +43,15 @@ With The Contractor installed, the office shows your own company:
 - **Your workshop stores** on the storekeeper's screen and the computer desk: consumables and spare parts for Advanced Damage System, if you use it.
 - **Your finances and overheads** on the two monitors of the finance desk.
 - **Desk computers and the laptop** show all of these in turn, changing every five minutes.
-- **Your staff** on the locker name tags: the first three permanent workers. A tag stays blank if you have fewer.
+- **Your staff** on the locker name tags: the first three permanent workers. A tag stays blank if you have fewer. The staff profile sideboard has a card with a photo and ratings for each of them, the holiday and training planner shows who is away, and the certificates wall shows what they have earned.
+- **Staff take a seat** on the mod's chairs and sofas.
 
 These work with or without it:
 
 - **Your land** is highlighted on the wall map and the map tables, and changes when you buy or sell. Every field has its number: a green label if you own it, a cream one if you don't.
 - **The game's weather** is on the weather screen (today) and the wall television (the days ahead).
 - **The clock** shows game time.
-- **The televisions** show another picture every hour of the game.
+- **The televisions** have channels: farm photos that take turns, the forecast, and farming today.
 
 ![Field numbers on the maps, example](docs/map_numbers.png)
 
@@ -60,20 +77,32 @@ The pictures are computer renders of the mod's models, not in-game screenshots, 
 
 Walk up to an item with a floating icon and press the key shown:
 
-- **Change clothes** at the staff lockers, hi-vis and boot rack, work trousers rack, coat stand or storage cupboard. They open the game's own wardrobe.
+- **Change clothes** at the staff lockers, coat pegs or coat stand. They open the game's own wardrobe.
 - **Open the workshop** at the machine key board, with all your farm's machines in it, wherever they are parked. With Advanced Damage System and a workshop of your own, it opens that mod's workshop management instead.
 - **Start the tractor** on the contracting award: it starts, revs twice and stops, with the game's own engine sound. In multiplayer only the person who pressed the key hears it.
+- **Workshop tab**: the same workshop list is also a tab in the shop menu.
+- **Change the TV channel**: each press goes to the next channel, then off.
+- **Make a brew** at the coffee machine or the range cooker.
+- **Light the log burner** and put it out again.
+- **Listen to the radio**: the game's own radio plays from the set on the desk.
+
+![Waxed jacket, range cooker and radio](docs/screens/16_jackets_cooker_radio.jpg)
 
 ## Known limitations
 
-- Chairs and sofas are decoration only. Staff sit on The Contractor's own seat markers, which bring their own chairs.
 - Desk-height items (computer, laptop, radio) may not be placeable over a desk; untested.
-- No lights: use a lighting mod. Appliances do not work.
+- The lights are part of the offices. Appliances other than the ones above do not work.
 - Names on the noticeboard and paperwork are made up.
 - The live lists read The Contractor's own data. If a new version of that mod changes it, a board shows a message until this mod is updated.
 
 ## Version history
 
+- 0.1.20.0: realistic waxed jacket on the coat stand and pegs; make a brew on the range cooker; TV channels with rotating photos; lamps that glow when the lights are on; backs on the boards, clock and pictures; radio remade.
+- 0.1.19.0: a tidier shop with 76 items. The ones taken out are still in the mod, so anything already placed stays. One door sign with a choice of wording.
+- 0.1.18.0: log burner on and off, with sound; make a brew at the coffee machine; certificates wall; dartboard.
+- 0.1.16.0 and 0.1.17.0: holiday and training planner, clocking-in machine, boot room, coat pegs, boot drier, tyre tables, picnic bench and yard sign.
+- 0.1.15.0: chill-out building, log burner and staff profile sideboard; sharper textures.
+- 0.1.11.0 to 0.1.14.0: furnished offices, open-plan offices, wall finishes, staff on the chairs and sofas, working radio, workshop tab.
 - 0.1.10.0: the desk computers and the laptop change every five minutes between live lists from The Contractor.
 - 0.1.9.5 to 0.1.9.9: real jobs on the whiteboard and the wall job board; new supplies screen, storekeeper's screen, computer desk with three monitors and finance desk with two; television pictures change every hour; plaque higher and with swirls on the contracting award; trophy cabinet with another shelf, a forage harvester, a baler, a combine and a direct seeder.
 - 0.1.9.4: floating icons at the furniture you can use; the tractor on the contracting award starts up.
@@ -103,7 +132,7 @@ Walk up to an item with a floating icon and press the key shown:
 
 ## Building from source
 
-The scripts need Python with Pillow and NumPy, and GIANTS' `i3dConverter.exe` (from the FS25 Blender exporter download; not included here). Each version is layered on the converted models of the one before, in this order: `build.py`, `proto.py` (0.0.5.0), `upd.py` with `wood.py` (0.0.6.0), `logo.py` and `update.py` (0.0.7.0), `colours.py` (0.0.8.0), `chesterfield_build.py` with `chesterfield.py` (0.0.9.0), `models_0.0.12`, `source_0.1.8`, `source_0.1.9`, `source_0.1.10`. They are here for reference: they use helpers and photos from earlier build folders, so they will not run from this repository unchanged. The Lua scripts in the finished mod are in `source_0.1.8/scripts`, `source_0.1.9` and `source_0.1.10`; the newest folder has the current one.
+The scripts need Python with Pillow and NumPy, and GIANTS' `i3dConverter.exe` (from the FS25 Blender exporter download; not included here). Each version is layered on the converted models of the one before, in this order: `build.py`, `proto.py` (0.0.5.0), `upd.py` with `wood.py` (0.0.6.0), `logo.py` and `update.py` (0.0.7.0), `colours.py` (0.0.8.0), `chesterfield_build.py` with `chesterfield.py` (0.0.9.0), `models_0.0.12`, `source_0.1.8`, `source_0.1.9`, `source_0.1.10`, `source_0.1.20`. They are here for reference: they use helpers and photos from earlier build folders, so they will not run from this repository unchanged. The Lua scripts in the finished mod are in `source_0.1.8/scripts`, `source_0.1.9`, `source_0.1.10` and `source_0.1.20`; the newest folder has the current one.
 
 ## Assets and licensing
 
@@ -115,56 +144,60 @@ The models are generated by the scripts in this repository. No third-party mod a
 
 | Item | Price |
 |---|---|
-| Partner's desk | €900 |
+| Door sign | €15 |
+| Large empty office | €85000 |
+| Medium furnished office | €74500 |
+| Small furnished office | €41500 |
+| Small furnished office for inside a shed | €10000 |
+| Large furnished office for inside a shed | €17500 |
+| Medium open-plan office | €15500 |
+| Large open-plan office | €26000 |
+| Chill-out building | €75500 |
+| Open chill-out area for inside a shed | €17000 |
+| Boot room for inside a shed | €7500 |
+| Log burner | €850 |
+| Staff profile sideboard | €750 |
+| Holiday and training planner | €180 |
+| Clocking-in machine | €260 |
+| Coat pegs and boot bench | €240 |
+| Warm air boot drier | €220 |
+| Tractor tyre table, large | €140 |
+| Tractor tyre table, small | €110 |
+| Picnic bench | €160 |
+| Company yard sign | €420 |
+| Certificates wall | €160 |
+| Dartboard | €90 |
 | Partner's desk with computer | €1100 |
-| Executive corner desk | €350 |
-| Reception counter | €600 |
 | Captain's chair | €350 |
-| Computer and monitor, desk height | €150 |
-| Laptop, desk height | €100 |
 | Filing cabinet | €300 |
 | Library bookcase | €650 |
-| Storage cupboard | €150 |
 | Printer and stand | €90 |
 | Waste bin | €10 |
 | Radio base station, desk height | €120 |
 | Machine key board | €40 |
-| Round conference table | €950 |
 | Round conference table with map | €1000 |
-| Meeting table, six seats | €350 |
-| Meeting table, eight seats | €450 |
-| Oval boardroom table | €2400 |
 | Oval boardroom table, in use | €2600 |
 | Eight-seat table with map | €500 |
 | Meeting room chair | €75 |
-| Freestanding whiteboard | €120 |
+| Whiteboard with your jobs | €120 |
 | Wall-mounted television | €250 |
-| Noticeboard | €50 |
 | Wall map of this farm area | €50 |
-| Wall job planner | €90 |
-| Weather screen | €90 |
+| Job board with your jobs | €90 |
+| Large computer desk, three monitors | €1450 |
+| Finance desk, two monitors | €1250 |
+| Supplies dashboard | €350 |
+| Workshop stores dashboard | €350 |
 | Chesterfield sofa, L-shaped | €1500 |
 | Chesterfield sofa, 2 seat | €700 |
 | Chesterfield sofa, 3 seat | €950 |
 | Chesterfield armchair | €450 |
 | Coffee table | €80 |
-| Tractor tyre coffee table | €110 |
-| Side table | €40 |
 | Television stand | €100 |
-| Freestanding television | €300 |
 | Pool table | €600 |
 | Pool cue stand | €120 |
 | Persian rug | €400 |
 | Staff lockers | €220 |
-| Hi-vis and boot rack | €90 |
 | Fitted kitchen | €1800 |
-| Refrigerator | €200 |
-| Cooker | €350 |
-| Sink unit | €250 |
-| Kitchen base unit | €120 |
-| Kitchen worktop run | €250 |
-| Kitchen unit with kettle | €180 |
-| Kitchen unit with microwave | €220 |
 | Coffee machine and cabinet | €150 |
 | Water cooler | €90 |
 | Dining table | €200 |
@@ -173,40 +206,17 @@ The models are generated by the scripts in this repository. No third-party mod a
 | Wall clock (game time) | €15 |
 | Coat stand with wax jacket | €120 |
 | Farm photographs, row of three | €120 |
-| Farm photographs, set of four | €150 |
-| Yard photographs | €150 |
 | Harvest photograph, large | €180 |
 | Company sign, your logo | €200 |
 | Fire extinguisher | €20 |
 | First aid cabinet | €25 |
 | Trophy cabinet | €550 |
 | Contracting award with model tractor | €50 |
-| Sign: Office | €15 |
-| Sign: Briefing | €15 |
-| Sign: Staff room | €15 |
-| Sign: Toilet | €10 |
-| Sign: Contracting | €40 |
-| Wall divider, 2 m | €100 |
-| Wall divider, 1 m | €60 |
-| Wall divider with window | €140 |
-| Wall divider with doorway | €130 |
-| Low office screen | €70 |
-| Toilet cubicle | €500 |
 | Toilet room with door | €900 |
 | Washbasin with mirror | €180 |
-| Round table, real oak (sample) | €950 |
-| Panelled wall, 2 m | €260 |
-| Panelled wall, 1 m | €150 |
-| Panelled wall with window | €320 |
-| Panelled wall with door | €420 |
-| Brick wall, 2 m | €220 |
-| Brick wall, 1 m | €130 |
-| Brick wall with window | €290 |
-| Brick wall with door | €390 |
 | Country dresser | €620 |
 | Country drawer unit | €240 |
 | Range cooker | €1400 |
 | Butler sink unit | €380 |
 | Cream fridge freezer | €450 |
-| Work trousers and boot rack | €90 |
 | Toilet | €150 |

@@ -1,0 +1,14 @@
+"""Runs PlaceableOfficeRadio.lua in a stand-in game."""
+import sys; from lupa import LuaRuntime
+def game(mod, only=True, active=True):
+    L = LuaRuntime(unpack_returned_tuples=True); g = L.globals(); g.ONLY, g.ACTIVE = only, active
+    L.execute('''function Class(c) return {__index=c} end MathUtil={vector2Length=function(a,b) return math.sqrt(a*a+b*b) end} AudioGroup={RADIO=3} GS_PRIO_VERY_HIGH=1 PlayerInputComponent={INPUT_CONTEXT_NAME="PLAYER"}
+GameSettings={SETTING={RADIO_VEHICLE_ONLY="v",RADIO_IS_ACTIVE="a",VOLUME_RADIO="vol"}} set={v=ONLY,a=ACTIVE,vol=.5} playing=false channel=1 vol=.5 names={}
+g_soundPlayer={getIsPlaying=function() return playing end,play=function() playing=true end,pause=function() playing=false end,nextChannel=function() channel=channel+1 end,previousChannel=function() channel=channel-1 end}
+g_gameSettings={getValue=function(_,k) return set[k] end,setValue=function(_,k,v) set[k]=v if k=="a" and not set.v then playing=v end end} g_soundMixer={setAudioGroupVolumeFactor=function(_,g,v) assert(g==3) vol=v end}
+InputAction={ACTIVATE_OBJECT="R",OFFICE_RADIO_NEXT="N",OFFICE_RADIO_PREVIOUS="B"} ev={} g_inputBinding={registerActionEvent=function(_,a,t,f) ev[a]={t=t,f=f} return true,a end,removeActionEventsByTarget=function(_,t) for k,e in pairs(ev) do if e.t==t then ev[k]=nil end end end,setActionEventText=function(_,e,t) ev[e].text=t end,setActionEventTextVisibility=function(_,e,v) ev[e].shown=v end,setActionEventActive=function(_,e,v) ev[e].active=v end,setActionEventTextPriority=function() end}
+objs={} ups={} g_currentMission={addUpdateable=function(_,u) ups[u]=u end,removeUpdateable=function(_,u) ups[u]=nil end,playRadio=function() playing=true end,pauseRadio=function() playing=false end,activatableObjectsSystem={addActivatable=function(_,o) objs[o]=o o:registerCustomInput("PLAYER") end,removeActivatable=function(_,o) if objs[o] then objs[o]=nil o:removeCustomInput() end end}}
+me={0,1,30} car=nil getWorldTranslation=function(n) return n[1],n[2],n[3] end g_localPlayer={rootNode=me,getIsInVehicle=function() return car~=nil end,getCurrentVehicle=function() return car end}
+math.atan2=math.atan2 or math.atan Event={} function InitEventClass() end function setVisibility() end SpecializationUtil={registerEventListener=function(t,n,c) t[n]=c[n] end} T={}
+function tick() for _,u in pairs(ups) do u:update(16) end for _,o in pairs(objs) do o:update(16) end end function go(z) me[3]=z tick() tick() end function press(k) ev[k].f(ev[k].t) tick() end function radio(z) local p={isClient=true,rootNode={0,.7,z}} T.onFinalizePlacement(p) return p end''')
+    L.execute(open(mod + "/scripts/OfficeSwitch.lua").read()); L.execute(open(mod + "/scripts/PlaceableOfficeRadio.lua").read()); L.execute("PlaceableOfficeRadio.registerEventListeners(T) r1=radio(0) r2=radio(-40)"); return L, g
