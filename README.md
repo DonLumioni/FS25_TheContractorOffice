@@ -4,7 +4,7 @@
 
 Office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC): 66 items in one construction tab, **The Contractors Furniture**. It was called The Contractor Office until 0.1.22.0. It is a compatible add-on for The Contractor by Ozz, released with his OK. It does not modify or include that mod. Publisher: DonLumioni.
 
-**Version 0.1.22.0, still in development.** The offices and other buildings are now in [The Contractors Yard](https://github.com/DonLumioni/FS25_TheContractorsYard).
+**Version 0.1.22.0, still in development.** New buildings, such as main offices and a chill-out building, are in [The Contractors Yard](https://github.com/DonLumioni/FS25_TheContractorsYard).
 
 ![Boardroom](docs/screens/1_boardroom.jpg)
 
@@ -20,7 +20,7 @@ If you had The Contractor Office: back up your save, delete the old `FS25_TheCon
 
 ## Buildings and clothes
 
-- **[The Contractors Yard](https://github.com/DonLumioni/FS25_TheContractorsYard)** has the offices, the chill-out building and the boot room. With both mods on, a building can come with its furniture from this mod.
+- **[The Contractors Yard](https://github.com/DonLumioni/FS25_TheContractorsYard)** has two main offices and a chill-out building. With both mods on, a building can come with its furniture from this mod.
 - **[The Contractor Wardrobe](https://github.com/DonLumioni/FS25_TheContractorsWardrobe)** has branded workwear.
 
 Neither is required. Offices you placed with an earlier version of this mod stay where they are: they are still in it, only no longer in its shop.
@@ -92,7 +92,7 @@ Walk up to an item with a floating icon and press the key shown:
 
 ## Version history
 
-- 0.1.22.0: renamed The Contractors Furniture, including the zip, and old saves find their items; the ten buildings moved to The Contractors Yard, and the ones already placed stay; the log burner also smokes from the Yard's chill-out building.
+- 0.1.22.0: renamed The Contractors Furniture, including the zip, and old saves find their items; the ten buildings are no longer in this mod's shop, and the ones already placed stay (the chill-out building is now sold by The Contractors Yard, the other nine are on hold); the log burner also smokes from the Yard's chill-out building.
 - 0.1.21.0: a TV channel for your own pictures.
 - 0.1.20.0: realistic waxed jacket on the coat stand and pegs; make a brew on the range cooker; TV channels with rotating photos; lamps that glow when the lights are on; backs on the boards, clock and pictures; radio remade.
 - 0.1.19.0: a tidier shop with 76 items. The ones taken out are still in the mod, so anything already placed stays. One door sign with a choice of wording.
