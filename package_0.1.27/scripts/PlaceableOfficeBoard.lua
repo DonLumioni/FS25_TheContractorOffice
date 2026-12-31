@@ -10,6 +10,8 @@
 --   planner   its staff's holidays and training for the next 14 days
 --   clock     the clocking-in machine: the time, and where everyone is
 --   cards     the time cards beside it, in the IN and the OUT rack
+--   control   the short version of The Contractors Control Centre, a mod of its
+--             own, see PlaceableOfficeControl.lua; without it the jobList
 -- A screen can also take turns: layouts="home jobList supplies" shows each for
 -- some minutes. "home" is the screen as the item's model has it.
 -- Everything is read from The Contractor's own lists (TCJobList,
@@ -181,7 +183,7 @@ function PlaceableOfficeBoard.registerXMLPaths(schema, basePath)
     -- one board, or several <screen> on one piece of furniture
     schema:register(XMLValueType.NODE_INDEX, basePath .. ".officeBoard#root", "Node the text is placed under")
     for _, key in ipairs({ basePath .. ".officeBoard", basePath .. ".officeBoard.screen(?)" }) do
-        schema:register(XMLValueType.STRING, key .. "#layout", "jobs, notes, jobList, supplies, parts, finances, overheads, planner, clock or cards")
+        schema:register(XMLValueType.STRING, key .. "#layout", "jobs, notes, jobList, supplies, parts, finances, overheads, planner, clock, cards or control")
         schema:register(XMLValueType.STRING, key .. "#layouts", "Several layouts that take turns, with home for the model's own screen")
         schema:register(XMLValueType.FLOAT, key .. "#minutes", "How long each of them shows, in real minutes", PlaceableOfficeBoard.MINUTES)
         schema:register(XMLValueType.FLOAT, key .. "#tilt", "Leaning back, in degrees, for a face that isn't turned", 0)
@@ -254,6 +256,13 @@ local function loadBoard(self, parent, key)
         width = self.xmlFile:getValue(key .. "#width", 1.2),
         height = self.xmlFile:getValue(key .. "#height", 0.75) }
     table.insert(self.officeBoards, board)
+    if layout == "control" then   -- its page has colours of its own
+        board.colours, board.coloursRequestId = g_i3DManager:loadSharedI3DFile(Utils.getFilename(PlaceableOfficeControl.COLOUR_FILE, self.baseDirectory), false, false)
+        if board.colours == nil or board.colours == 0 then
+            Logging.warning("TheContractorOffice: could not load the colours for a screen")
+            board.colours, board.layout = nil, "jobList"
+        end
+    end
     local layouts = self.xmlFile:getValue(key .. "#layouts")
     if layouts ~= nil then
         board.layout = "home"
@@ -283,6 +292,10 @@ function PlaceableOfficeBoard:onDelete()
     for _, board in ipairs(self.officeBoards or {}) do
         delete(board.overlay)
         g_i3DManager:releaseSharedI3DFile(board.requestId)
+        if board.colours ~= nil then
+            delete(board.colours)
+            g_i3DManager:releaseSharedI3DFile(board.coloursRequestId)
+        end
         if board.pictureRequestId ~= nil then
             g_i3DManager:releaseSharedI3DFile(board.pictureRequestId)
         end
@@ -1230,6 +1243,12 @@ local function measure(style, text)
     return line, width
 end
 
+-- How wide a text is, in capital heights.
+function PlaceableOfficeBoard.getTextWidth(style, text)
+    local _, width = measure(PlaceableOfficeBoard.STYLES[style], text)
+    return width
+end
+
 -- Shrinks a long text a little, then cuts it.
 local function fit(style, text, size, room)
     local line, width = measure(style, text)
@@ -1298,7 +1317,19 @@ function PlaceableOfficeBoard:updateOfficeBoard(board)
         farmId = g_currentMission:getFarmId()
     end
     local items, pages
-    if board.layout == "jobs" then
+    local centre = board.layout == "control" and PlaceableOfficeControl.getCentre() or nil
+    if centre ~= nil then
+        local glance = read(centre.getGlance, centre)
+        items, pages = read(PlaceableOfficeControl.getItems, glance), 1
+        if glance == nil then
+            board.wait = PlaceableOfficeControl.READING_MS
+        end
+    end
+    if items ~= nil then
+        board.page = 0
+    elseif board.layout == "control" then
+        items, pages = PlaceableOfficeBoard.getJobListItems(farmId, board.page)
+    elseif board.layout == "jobs" then
         items, pages = PlaceableOfficeBoard.getJobItems(farmId), 1
     elseif board.layout == "notes" then
         items, pages = PlaceableOfficeBoard.getNoteItems(farmId, board.width, board.height), 1
@@ -1338,13 +1369,19 @@ function PlaceableOfficeBoard:updateOfficeBoard(board)
     for _ in pairs(style.colours) do
         numColours = numColours + 1
     end
-    local function add(item, index, x, y, z, width, height)
+    local function getSquare(colour)
+        if style.colours[colour] ~= nil then
+            return getChildAt(shapes, style.colours[colour])
+        end
+        return getChildAt(getChildAt(board.colours, 0), PlaceableOfficeControl.COLOURS[colour])
+    end
+    local function add(item, shape, x, y, z, width, height)
         z = item.z or z
         if item.tilt ~= nil then   -- turned with its note, round the note's middle
             local c, s, dx, dy = math.cos(item.tilt), math.sin(item.tilt), x - item.cx, y - item.cy
             x, y = item.cx + dx * c - dy * s, item.cy + dx * s + dy * c
         end
-        local node = clone(getChildAt(shapes, index), false, false, false)
+        local node = clone(shape, false, false, false)
         link(board.root, node)
         setTranslation(node, x, y, z)
         if item.tilt ~= nil then
@@ -1358,16 +1395,16 @@ function PlaceableOfficeBoard:updateOfficeBoard(board)
         local x, y, size, room = item.x * board.width, item.y * board.height, item.size * board.height, item.room * board.width
         if item.bar ~= nil then
             -- the squares are one metre, from their lower left corner
-            add(item, style.colours[item.colour], x, y - size / 2, item.colour == "track" and 0 or 0.0008, room * item.bar, size)
+            add(item, getSquare(item.colour), x, y - size / 2, item.colour == "track" and 0 or 0.0008, room * item.bar, size)
         elseif item.pin then
-            add(item, style.colours[item.colour], x, y, 0, 1, 1)
+            add(item, getSquare(item.colour), x, y, 0, 1, 1)
         else
-            local material = getMaterial(getChildAt(shapes, style.colours[item.colour]), 0)
+            local material = getMaterial(getSquare(item.colour), 0)
             local line, width, letterSize = fit(style, item.text, size, room)
             x = x - width * letterSize * item.align
             for _, letter in ipairs(line) do
                 if letter[1] ~= nil then
-                    setMaterial(add(item, numColours + letter[1] - 1, x, y - letterSize / 2, 0.0008, letterSize, letterSize), material, 0)
+                    setMaterial(add(item, getChildAt(shapes, numColours + letter[1] - 1), x, y - letterSize / 2, 0.0008, letterSize, letterSize), material, 0)
                 end
                 x = x + letter[2] * letterSize
             end
