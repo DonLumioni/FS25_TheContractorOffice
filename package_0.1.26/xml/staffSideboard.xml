@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeTeam">
+    <storeData>
+        <name>Staff profile sideboard</name>
+        <functions><function>A walnut sideboard with a card for each of your staff in The Contractor: their name, their photo, their best skills and how well they handle each size of tractor. More than eight take turns.</function></functions>
+        <image>images/staffSideboard.dds</image>
+        <price>750</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/staffSideboard.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeTimberConfigurations title="Wood">
+        <officeTimberConfiguration name="Mahogany" color="0.1166 0.0189 0.0066" saveId="officeTimber1"/>
+        <officeTimberConfiguration name="Dark walnut" color="0.0738 0.0303 0.0119" saveId="officeTimber2" isDefault="true"/>
+        <officeTimberConfiguration name="Antique oak" color="0.2932 0.1332 0.0385" saveId="officeTimber3"/>
+    </officeTimberConfigurations>
+    <officeColour>
+        <face node="timber" kind="officeTimber"/>
+    </officeColour>
+    <officeTeam root="itemRoot" bar="bar" star="star" light="light" dark="dark" green="green">
+        <card translation="-0.7725 1.655 -0.008" blank="blank1" photo="photo1"/>
+        <card translation="-0.2575 1.655 -0.008" blank="blank2" photo="photo2"/>
+        <card translation="0.2575 1.655 -0.008" blank="blank3" photo="photo3"/>
+        <card translation="0.7725 1.655 -0.008" blank="blank4" photo="photo4"/>
+        <card translation="-0.7725 1.225 -0.008" photoRight="true" blank="blank5" photo="photo5"/>
+        <card translation="-0.2575 1.225 -0.008" photoRight="true" blank="blank6" photo="photo6"/>
+        <card translation="0.2575 1.225 -0.008" photoRight="true" blank="blank7" photo="photo7"/>
+        <card translation="0.7725 1.225 -0.008" photoRight="true" blank="blank8" photo="photo8"/>
+    </officeTeam>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+        <i3dMapping id="timber" node="0>0|0"/>
+        <i3dMapping id="blank1" node="0>0|5|0"/>
+        <i3dMapping id="blank2" node="0>0|5|1"/>
+        <i3dMapping id="blank3" node="0>0|5|2"/>
+        <i3dMapping id="blank4" node="0>0|5|3"/>
+        <i3dMapping id="blank5" node="0>0|5|4"/>
+        <i3dMapping id="blank6" node="0>0|5|5"/>
+        <i3dMapping id="blank7" node="0>0|5|6"/>
+        <i3dMapping id="blank8" node="0>0|5|7"/>
+        <i3dMapping id="bar" node="0>0|6|0"/>
+        <i3dMapping id="star" node="0>0|6|1"/>
+        <i3dMapping id="light" node="0>0|6|2"/>
+        <i3dMapping id="dark" node="0>0|6|3"/>
+        <i3dMapping id="green" node="0>0|6|4"/>
+        <i3dMapping id="photo1" node="0>0|7|0"/>
+        <i3dMapping id="photo2" node="0>0|7|1"/>
+        <i3dMapping id="photo3" node="0>0|7|2"/>
+        <i3dMapping id="photo4" node="0>0|7|3"/>
+        <i3dMapping id="photo5" node="0>0|7|4"/>
+        <i3dMapping id="photo6" node="0>0|7|5"/>
+        <i3dMapping id="photo7" node="0>0|7|6"/>
+        <i3dMapping id="photo8" node="0>0|7|7"/>
+    </i3dMappings>
+</placeable>

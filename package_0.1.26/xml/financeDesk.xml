@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeScreenDesk">
+    <storeData>
+        <name>Finance desk, two monitors</name>
+        <functions><function>Contractor office furniture. Live monitors with the finances and the overheads from The Contractor.</function></functions>
+        <image>images/financeDesk.dds</image>
+        <price>1250</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/financeDesk.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeTimberConfigurations title="Wood">
+        <officeTimberConfiguration name="Mahogany" color="0.1166 0.0189 0.0066" saveId="officeTimber1"/>
+        <officeTimberConfiguration name="Dark walnut" color="0.0738 0.0303 0.0119" saveId="officeTimber2" isDefault="true"/>
+        <officeTimberConfiguration name="Antique oak" color="0.2932 0.1332 0.0385" saveId="officeTimber3"/>
+    </officeTimberConfigurations>
+    <officeColour>
+        <face node="timber" kind="officeTimber"/>
+    </officeColour>
+    <officeLogo root="itemRoot">
+        <face shape="mugGeneric" show="generic" translation="-0.56 0.75 0.2" rotation="0 20 0" scale="1 1 1"/>
+        <face shape="mugLogo" show="player" translation="-0.56 0.75 0.2" rotation="0 20 0" scale="1 1 1"/>
+        <face shape="mugGeneric" show="generic" translation="-0.56 0.75 0.2" rotation="0 200 0" scale="1 1 1"/>
+        <face shape="mugLogo" show="player" translation="-0.56 0.75 0.2" rotation="0 200 0" scale="1 1 1"/>
+    </officeLogo>
+    <officeBoard root="itemRoot">
+        <screen layout="finances" translation="-0.5976 1.085 -0.1364" turn="10" width="0.7" height="0.4375"/>
+        <screen layout="overheads" translation="0.1426 1.085 -0.1364" turn="-10" width="0.7" height="0.4375"/>
+    </officeBoard>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+        <i3dMapping id="timber" node="0>0|0"/>
+    </i3dMappings>
+</placeable>

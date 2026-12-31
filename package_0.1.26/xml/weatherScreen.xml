@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeWeather">
+    <storeData>
+        <name>Weather screen</name>
+        <functions><function>Contractor office furniture</function></functions>
+        <image>images/weatherScreen.dds</image>
+        <price>90</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/weatherScreen.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeWeather root="itemRoot" layout="board" translation="0 1.56 0.0360" width="0.8" height="0.52"/>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+    </i3dMappings>
+</placeable>

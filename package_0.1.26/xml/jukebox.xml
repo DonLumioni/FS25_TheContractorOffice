@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeRadio">
+    <storeData>
+        <name>Jukebox</name>
+        <functions><function>A working jukebox: stand next to it to turn it on and change channels. It plays the game's radio stations and lights up while it does.</function></functions>
+        <image>images/jukebox.dds</image>
+        <price>650</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/jukebox.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeRadio name="jukebox" lit="lit" unlit="unlit" light="jukeLight"/>
+    <triggerMarkers>
+        <triggerMarker node="marker" filename="i3d/markerMusic.i3d"/>
+    </triggerMarkers>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+        <i3dMapping id="lit" node="0>0|9"/>
+        <i3dMapping id="unlit" node="0>0|10"/>
+        <i3dMapping id="jukeLight" node="0>0|11"/>
+        <i3dMapping id="marker" node="0>0|12"/>
+    </i3dMappings>
+</placeable>

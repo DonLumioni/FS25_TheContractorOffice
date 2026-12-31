@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officePlain">
+    <storeData>
+        <name>Round table, real oak (sample)</name>
+        <functions><function>Contractor office furniture</function></functions>
+        <image>images/tableRoundWood.dds</image>
+        <price>950</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/tableRoundWood.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <i3dMappings>
+        <i3dMapping id="visual" node="0>0"/>
+        <i3dMapping id="oak" node="0>0|0"/>
+        <i3dMapping id="charcoal" node="0>0|1"/>
+        <i3dMapping id="green" node="0>0|2"/>
+        <i3dMapping id="white" node="0>0|3"/>
+        <i3dMapping id="walnut" node="0>0|4"/>
+        <i3dMapping id="collision" node="0>1"/>
+        <i3dMapping id="pickCollision" node="0>2"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+    </i3dMappings>
+</placeable>

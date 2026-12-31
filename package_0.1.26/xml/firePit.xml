@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeFire">
+    <storeData>
+        <name>Fire pit</name>
+        <functions><function>A ring of field stones with a fire that burns, smokes and lights up the yard at night. Stand next to it to light it or put it out.</function></functions>
+        <image>images/firePit.dds</image>
+        <price>320</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/firePit.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeFire flames="flames" smoke="smoke" light="fireLight" isOpen="true" canSwitch="true">
+        <sounds>
+            <crackle file="sounds/fireCrackle.ogg" linkNode="itemRoot" innerRadius="2" outerRadius="16" loops="0" fadeOut="0.4">
+                <volume indoor="0.7" outdoor="0.7"/>
+            </crackle>
+        </sounds>
+    </officeFire>
+    <triggerMarkers>
+        <triggerMarker node="marker" filename="i3d/markerFire.i3d"/>
+    </triggerMarkers>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+        <i3dMapping id="flames" node="0>0|4"/>
+        <i3dMapping id="smoke" node="0>0|5"/>
+        <i3dMapping id="fireLight" node="0>0|6"/>
+        <i3dMapping id="marker" node="0>0|7"/>
+    </i3dMappings>
+</placeable>
