@@ -11,7 +11,9 @@
 --   clock     the clocking-in machine: the time, and where everyone is
 --   cards     the time cards beside it, in the IN and the OUT rack
 --   control   the short version of The Contractors Control Centre, a mod of its
---             own, see PlaceableOfficeControl.lua; without it the jobList
+--             own, see PlaceableOfficeControl.lua; without it the jobList.
+--             controlMap, controlJobs, controlAhead, controlHarvest and
+--             controlCare show one part of it each
 -- A screen can also take turns: layouts="home jobList supplies" shows each for
 -- some minutes. "home" is the screen as the item's model has it.
 -- Everything is read from The Contractor's own lists (TCJobList,
@@ -183,7 +185,7 @@ function PlaceableOfficeBoard.registerXMLPaths(schema, basePath)
     -- one board, or several <screen> on one piece of furniture
     schema:register(XMLValueType.NODE_INDEX, basePath .. ".officeBoard#root", "Node the text is placed under")
     for _, key in ipairs({ basePath .. ".officeBoard", basePath .. ".officeBoard.screen(?)" }) do
-        schema:register(XMLValueType.STRING, key .. "#layout", "jobs, notes, jobList, supplies, parts, finances, overheads, planner, clock, cards or control")
+        schema:register(XMLValueType.STRING, key .. "#layout", "jobs, notes, jobList, supplies, parts, finances, overheads, planner, clock, cards, control, controlMap, controlJobs, controlAhead, controlHarvest or controlCare")
         schema:register(XMLValueType.STRING, key .. "#layouts", "Several layouts that take turns, with home for the model's own screen")
         schema:register(XMLValueType.FLOAT, key .. "#minutes", "How long each of them shows, in real minutes", PlaceableOfficeBoard.MINUTES)
         schema:register(XMLValueType.FLOAT, key .. "#tilt", "Leaning back, in degrees, for a face that isn't turned", 0)
@@ -256,11 +258,11 @@ local function loadBoard(self, parent, key)
         width = self.xmlFile:getValue(key .. "#width", 1.2),
         height = self.xmlFile:getValue(key .. "#height", 0.75) }
     table.insert(self.officeBoards, board)
-    if layout == "control" then   -- its page has colours of its own
+    if PlaceableOfficeControl.PAGES[layout] ~= nil then   -- its page has colours of its own
         board.colours, board.coloursRequestId = g_i3DManager:loadSharedI3DFile(Utils.getFilename(PlaceableOfficeControl.COLOUR_FILE, self.baseDirectory), false, false)
         if board.colours == nil or board.colours == 0 then
             Logging.warning("TheContractorOffice: could not load the colours for a screen")
-            board.colours, board.layout = nil, "jobList"
+            board.colours, board.layout = nil, PlaceableOfficeControl.PAGES[layout].instead
         end
     end
     local layouts = self.xmlFile:getValue(key .. "#layouts")
@@ -1317,42 +1319,46 @@ function PlaceableOfficeBoard:updateOfficeBoard(board)
         farmId = g_currentMission:getFarmId()
     end
     local items, pages
-    local centre = board.layout == "control" and PlaceableOfficeControl.getCentre() or nil
+    local layout, control = board.layout, PlaceableOfficeControl.PAGES[board.layout]
+    local centre = control ~= nil and PlaceableOfficeControl.getCentre() or nil
     if centre ~= nil then
         local glance = read(centre.getGlance, centre)
-        items, pages = read(PlaceableOfficeControl.getItems, glance), 1
+        items, pages = read(PlaceableOfficeControl.getItems, glance, layout), 1
         if glance == nil then
             board.wait = PlaceableOfficeControl.READING_MS
         end
     end
+    if items == nil and control ~= nil then
+        layout = control.instead
+    end
     if items ~= nil then
         board.page = 0
-    elseif board.layout == "control" then
-        items, pages = PlaceableOfficeBoard.getJobListItems(farmId, board.page)
-    elseif board.layout == "jobs" then
+    elseif layout == "controlNone" then
+        items, pages = PlaceableOfficeControl.getNoItems(), 1
+    elseif layout == "jobs" then
         items, pages = PlaceableOfficeBoard.getJobItems(farmId), 1
-    elseif board.layout == "notes" then
+    elseif layout == "notes" then
         items, pages = PlaceableOfficeBoard.getNoteItems(farmId, board.width, board.height), 1
-    elseif board.layout == "jobList" then
+    elseif layout == "jobList" then
         items, pages = PlaceableOfficeBoard.getJobListItems(farmId, board.page)
-    elseif board.layout == "planner" then
+    elseif layout == "planner" then
         items, pages = PlaceableOfficeBoard.getPlannerItems(farmId, board.width, board.height, board.page)
-    elseif board.layout == "clock" then
+    elseif layout == "clock" then
         items, pages = PlaceableOfficeBoard.getClockItems(farmId), 1
-    elseif board.layout == "cards" then
+    elseif layout == "cards" then
         items, pages = PlaceableOfficeBoard.getCardItems(farmId, board.width, board.height), 1
-    elseif board.layout == "finances" then
+    elseif layout == "finances" then
         items, pages = PlaceableOfficeBoard.getFinanceItems(farmId), 1
-    elseif board.layout == "overheads" then
+    elseif layout == "overheads" then
         items, pages = PlaceableOfficeBoard.getOverheadItems(farmId, board.page)
     else
-        items, pages = PlaceableOfficeBoard.getStockItems(board.layout, farmId, board.page)
+        items, pages = PlaceableOfficeBoard.getStockItems(layout, farmId, board.page)
     end
     board.page = (board.page + 1) % pages
 
     local parts = {}
     for _, item in ipairs(items) do
-        table.insert(parts, string.format("%s|%.2f|%.3f|%.3f|%s", item.text or "", item.bar or 0, item.x, item.y, item.colour))
+        table.insert(parts, string.format("%s|%.2f|%.3f|%.3f|%s|%.3f|%.3f", item.text or "", item.bar or 0, item.x, item.y, item.colour, item.size or 0, item.room or 0))
     end
     local signature = table.concat(parts, "\n")
     if signature == board.signature then

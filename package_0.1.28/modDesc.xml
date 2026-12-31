@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <modDesc descVersion="116">
     <author>DonLumioni</author>
-    <version>0.1.27.0</version>
+    <version>0.1.28.1</version>
     <title><en>The Contractors Furniture</en></title>
     <description><en>Furniture and decorations for a contractor's office, meeting room, staff room, kitchen and washroom. A compatible add-on for The Contractor by Ozz. The buildings are in The Contractors Yard.</en></description>
     <iconFilename>icon.dds</iconFilename>
@@ -75,6 +75,11 @@
         <storeItem xmlFilename="xml/financeDesk.xml"/>
         <storeItem xmlFilename="xml/controlScreenLarge.xml"/>
         <storeItem xmlFilename="xml/controlScreen.xml"/>
+        <storeItem xmlFilename="xml/controlScreenHarvest.xml"/>
+        <storeItem xmlFilename="xml/controlScreenCare.xml"/>
+        <storeItem xmlFilename="xml/controlWallPanel.xml"/>
+        <storeItem xmlFilename="xml/controlDesk.xml"/>
+        <storeItem xmlFilename="xml/controlCarpet.xml"/>
         <storeItem xmlFilename="xml/suppliesScreen.xml"/>
         <storeItem xmlFilename="xml/storesScreen.xml"/>
         <storeItem xmlFilename="xml/sofaL.xml"/>
@@ -195,6 +200,7 @@
         <type name="officeTractorAward" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeAward"/><specialization name="officeTractorSound"/><specialization name="triggerMarkers"/></type>
         <type name="officeBoard" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeBoard"/></type>
         <type name="officeControl" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeBoard"/><specialization name="officeControl"/></type>
+        <type name="officeControlDesk" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeColour"/><specialization name="officeLogo"/><specialization name="officeBoard"/><specialization name="officeControl"/></type>
         <type name="officeScreenDesk" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeColour"/><specialization name="officeLogo"/><specialization name="officeBoard"/></type>
         <type name="officeTv" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeTv"/><specialization name="triggerMarkers"/></type>
         <type name="officeWeatherTv" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeWeather"/><specialization name="officeTv"/><specialization name="triggerMarkers"/></type>
