@@ -142,7 +142,11 @@ function OfficeWorkshopTab.install(shop)
     local frame = ads ~= nil and ads.ADS_InGameMenuFrame or nil
     local hasIcon = frame ~= nil and frame.MOD_DIR ~= nil
     local layout = hasIcon and "gui/workshopTabDamageSystem.xml" or "gui/workshopTab.xml"
-    local icon = hasIcon and frame.MOD_DIR .. "images/icons/workshop/workshop_manage.dds" or directory .. "gui/workshopTab.dds"
+    -- Newer versions of Advanced Damage System no longer have this picture: use our own then.
+    local icon = hasIcon and frame.MOD_DIR .. "images/icons/workshop/workshop_manage.dds" or nil
+    if icon == nil or not fileExists(icon) then
+        icon = directory .. "gui/workshopTab.dds"
+    end
 
     local page = OfficeWorkshopTab.new()
     g_gui:loadGui(directory .. layout, "officeWorkshopTabFrame", page, false)
