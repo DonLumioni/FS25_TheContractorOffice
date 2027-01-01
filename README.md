@@ -1,5 +1,7 @@
 # The Contractors Furniture (FS25)
 
+> **Development status — 1 January 2027:** installed test package **0.1.30.0** (804 files; SHA-256 `4b71fb8cf40b2cbea5bc7eff4a2dda69a3d88aad0d1168d55812c6b2c7c7d5be`). [Review branch `review/furniture-0.1.30.0`](https://github.com/DonLumioni/FS25_TheContractorsFurniture/tree/review/furniture-0.1.30.0), commit `dc1122a222ff`. This is a development snapshot, not a release or game acceptance. The default-branch sources and release history below remain historical until promoted. 
+
 ![Logo](docs/logo.png)
 
 Office, meeting room, staff room, kitchen and washroom furniture for Farming Simulator 25 (PC): 66 items in one construction tab, **The Contractors Furniture**. It was called The Contractor Office until 0.1.22.0. It is a compatible add-on for The Contractor by Ozz, released with his OK. It does not modify or include that mod. Publisher: DonLumioni.
