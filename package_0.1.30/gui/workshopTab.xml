@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GUI name="officeWorkshopTabFrame">
+    <GuiElement profile="fs25_shopContainer">
+        <GuiElement profile="fs25_shopHeaderPanel">
+            <Text profile="fs25_menuHeaderTitle" text="Workshop"/>
+        </GuiElement>
+        <Text profile="fs25_menuHeaderTitle" id="siteLabel" position="50px -180px" anchorTopLeft="true" text="Workshop"/>
+    </GuiElement>
+</GUI>

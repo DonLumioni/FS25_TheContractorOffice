@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeTractorAward">
+    <storeData>
+        <name>Contracting award with model tractor</name>
+        <functions><function>Contractor office furniture. Start the tractor to hear its engine.</function></functions>
+        <image>images/tractorDisplay.dds</image>
+        <price>50</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/tractorDisplay.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeAward root="itemRoot" translation="0 0.52 0.2152" rotation="0 0 0">
+        <line text="{left} {title} {right}" height="0.0320" size="0.0235" width="0.625"/>
+        <line text="{firm}" height="-0.0420" size="0.0360" width="0.6"/>
+    </officeAward>
+    <officeTractorSound triggerNode="tractorSoundTrigger"/>
+    <triggerMarkers>
+        <triggerMarker node="tractorSoundTriggerIcon" filename="$data/shared/assets/marker/markerIconExclamationMark.i3d"/>
+    </triggerMarkers>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+        <i3dMapping id="tractorSoundTrigger" node="0>4"/>
+        <i3dMapping id="tractorSoundTriggerIcon" node="0>5"/>
+    </i3dMappings>
+</placeable>

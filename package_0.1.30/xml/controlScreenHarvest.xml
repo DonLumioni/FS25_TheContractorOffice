@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeBoard">
+    <storeData>
+        <name>Control Centre side screen, harvest ahead</name>
+        <functions><function>An upright screen for beside the large wall screen. With The Contractors Control Centre it shows the harvest of the next twelve months and the crops that are ripe first.</function></functions>
+        <image>images/controlScreenHarvest.dds</image>
+        <price>300</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/controlScreenHarvest.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeBoard root="itemRoot" layout="controlHarvest" translation="0 1.74 0.0500" width="0.74" height="1.35"/>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+    </i3dMappings>
+</placeable>

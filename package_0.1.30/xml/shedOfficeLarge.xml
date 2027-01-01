@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeFurnished">
+    <storeData>
+        <name>Large furnished office for inside a shed</name>
+        <functions><function>A furnished office, 8 x 4.6 m, to stand inside a workshop or a large shed: two desks with live screens, and a staff room behind glass.</function></functions>
+        <image>images/shedOfficeLarge.dds</image>
+        <price>17500</price>
+        <dailyUpkeep>4</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base>
+        <filename>i3d/shedOfficeLarge.i3d</filename>
+        <canBeDeleted>true</canBeDeleted>
+    </base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <indoorAreas><indoorArea startNode="indoorStart" widthNode="indoorWidth" heightNode="indoorHeight"/></indoorAreas>
+    <tipOcclusionUpdateAreas><tipOcclusionUpdateArea startNode="updateStart" endNode="updateEnd"/></tipOcclusionUpdateAreas>
+    <ai><updateAreas><updateArea startNode="updateStart" endNode="updateEnd"/></updateAreas></ai>
+    <lights>
+        <group triggerNode="lightTrigger"/>
+        <realLights>
+            <low>
+                <light node="lowLight1" groupIndex="1"/>
+                <light node="lowLight2" groupIndex="1"/>
+                <light node="glowLow" groupIndex="1"/>
+            </low>
+            <high>
+                <light node="light1" groupIndex="1"/>
+                <light node="light2" groupIndex="1"/>
+                <light node="light3" groupIndex="1"/>
+                <light node="light4" groupIndex="1"/>
+                <light node="glowHigh" groupIndex="1"/>
+            </high>
+        </realLights>
+    </lights>
+    <animatedObjects>
+        <animatedObject saveId="officeBoardroomDoor">
+            <animation duration="1.2"><part node="boardroomDoor"><keyFrame time="0" rotation="0 0 0"/><keyFrame time="1.2" rotation="0 95 0"/></part></animation>
+            <controls triggerNode="boardroomTrigger" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate"/>
+        </animatedObject>
+        <animatedObject saveId="officeFrontDoors">
+            <animation duration="1.2"><part node="frontLeft"><keyFrame time="0" rotation="0 0 0"/><keyFrame time="1.2" rotation="0 95 0"/></part></animation>
+            <controls triggerNode="frontTrigger" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate"/>
+        </animatedObject>
+    </animatedObjects>
+    <officeLogo root="itemRoot">
+        <face shape="generic" show="generic" translation="-2.3198 2.335 2.388" rotation="0 0 0" scale="0.2652 0.2652 1"/>
+        <face shape="logo" show="player" translation="-2.3198 2.335 2.388" rotation="0 0 0" scale="0.2652 0.2652 1"/>
+    </officeLogo>
+    <officeAward root="itemRoot" translation="-1.33 2.335 2.388" rotation="0 0 0">
+        <line text="{firm}" height="0.010" size="0.1394" width="1.47" materialNode="signGold"/>
+    </officeAward>
+    <officeFurniture>
+        <item filename="xml/computerDesk.xml" translation="-2.62 0.03 -1.78" turn="0"/>
+        <item filename="xml/officeChair.xml" translation="-2.62 0.03 -0.82" turn="180"/>
+        <item filename="xml/financeDesk.xml" translation="-0.17 0.03 -1.8" turn="0"/>
+        <item filename="xml/officeChair.xml" translation="-0.17 0.03 -0.86" turn="180"/>
+        <item filename="xml/wallTv.xml" translation="-1.4 0.03 -2.245" turn="0"/>
+        <item filename="xml/jobBoard.xml" translation="-3.945 0.03 -0.35" turn="90"/>
+        <item filename="xml/keyCabinet.xml" translation="-3.945 0.03 1.35" turn="90"/>
+        <item filename="xml/printer.xml" translation="-0.45 0.03 1.92" turn="180"/>
+        <item filename="xml/wasteBin.xml" translation="-1.13 0.03 -0.75" turn="0"/>
+        <item filename="xml/coffeeStation.xml" translation="1.62 0.03 -1.94" turn="0"/>
+        <item filename="xml/waterCooler.xml" translation="2.4 0.03 -2.03" turn="0"/>
+        <item filename="xml/fridgeCream.xml" translation="3.45 0.03 -1.94" turn="0"/>
+        <item filename="xml/lockers.xml" translation="3.67 0.03 1.15" turn="-90"/>
+        <item filename="xml/diningTable.xml" translation="2.4 0.03 -0.55" turn="0"/>
+        <item filename="xml/diningChair.xml" translation="2.1 0.03 -1.02" turn="0"/>
+        <item filename="xml/diningChair.xml" translation="2.7 0.03 -1.02" turn="0"/>
+        <item filename="xml/diningChair.xml" translation="2.1 0.03 -0.08" turn="180"/>
+        <item filename="xml/diningChair.xml" translation="2.7 0.03 -0.08" turn="180"/>
+        <item filename="xml/wallClock.xml" translation="3.945 0.03 -0.45" turn="-90"/>
+        <item filename="xml/plant.xml" translation="2.45 0.03 1.92" turn="0"/>
+        <item filename="xml/extinguisher.xml" translation="-2.22 0.03 2.13" turn="180"/>
+    </officeFurniture>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="boardroomDoor" node="0>4"/>
+        <i3dMapping id="frontLeft" node="0>5"/>
+        <i3dMapping id="boardroomTrigger" node="0>6"/>
+        <i3dMapping id="frontTrigger" node="0>7"/>
+        <i3dMapping id="lightTrigger" node="0>8"/>
+        <i3dMapping id="indoorStart" node="0>9"/>
+        <i3dMapping id="testAreaStart" node="0>10"/>
+        <i3dMapping id="updateStart" node="0>11"/>
+        <i3dMapping id="glowHigh" node="0>13|0"/>
+        <i3dMapping id="glowLow" node="0>13|1"/>
+        <i3dMapping id="indoorWidth" node="0>9|0"/>
+        <i3dMapping id="indoorHeight" node="0>9|1"/>
+        <i3dMapping id="testAreaEnd" node="0>10|0"/>
+        <i3dMapping id="updateEnd" node="0>11|0"/>
+        <i3dMapping id="signGold" node="0>0|7"/>
+        <i3dMapping id="light1" node="0>12|0"/>
+        <i3dMapping id="light2" node="0>12|1"/>
+        <i3dMapping id="light3" node="0>12|2"/>
+        <i3dMapping id="light4" node="0>12|3"/>
+        <i3dMapping id="lowLight1" node="0>12|4"/>
+        <i3dMapping id="lowLight2" node="0>12|5"/>
+    </i3dMappings>
+</placeable>

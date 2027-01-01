@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeRoom">
+    <storeData>
+        <name>Toilet room with door</name>
+        <functions><function>Contractor office furniture</function></functions>
+        <image>images/toiletRoom.dds</image>
+        <price>900</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/toiletRoom.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <animatedObjects>
+        <animatedObject saveId="toiletDoor">
+            <animation duration="1.2">
+                <part node="door">
+                    <keyFrame time="0" rotation="0 0 0"/>
+                    <keyFrame time="1.2" rotation="0 -100 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="doorTrigger" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate"/>
+        </animatedObject>
+    </animatedObjects>
+    <i3dMappings>
+        <i3dMapping id="visual" node="0>0"/>
+        <i3dMapping id="oak" node="0>0|0"/>
+        <i3dMapping id="charcoal" node="0>0|1"/>
+        <i3dMapping id="grey" node="0>0|2"/>
+        <i3dMapping id="white" node="0>0|3"/>
+        <i3dMapping id="steel" node="0>0|4"/>
+        <i3dMapping id="screen" node="0>0|5"/>
+        <i3dMapping id="walnut" node="0>0|6"/>
+        <i3dMapping id="cream" node="0>0|7"/>
+        <i3dMapping id="sign_plate" node="0>0|8"/>
+        <i3dMapping id="sign_ink" node="0>0|9"/>
+        <i3dMapping id="collision" node="0>1"/>
+        <i3dMapping id="pickCollision" node="0>2"/>
+        <i3dMapping id="door" node="0>3"/>
+        <i3dMapping id="door_steel" node="0>3|0"/>
+        <i3dMapping id="door_walnut" node="0>3|1"/>
+        <i3dMapping id="doorCollision" node="0>3|2"/>
+        <i3dMapping id="doorTriggerPos" node="0>4"/>
+        <i3dMapping id="doorTrigger" node="0>4|0"/>
+        <i3dMapping id="testAreaStart" node="0>5"/>
+        <i3dMapping id="testAreaEnd" node="0>5|0"/>
+    </i3dMappings>
+</placeable>

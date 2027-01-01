@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeBeacon">
+    <storeData>
+        <name>Box of beacons and lights</name>
+        <functions><function>An old crate of beacons and road lamps, a beacon bar and a beacon on a tripod, with your logo. The beacons can be switched on and off.</function></functions>
+        <image>images/beaconBox.dds</image>
+        <price>340</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/beaconBox.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeLogo root="itemRoot">
+        <face shape="generic" show="generic" translation="0.0211 0.1775 0.5326" rotation="-0.00 -9.00 0" scale="0.17 0.17 1"/>
+        <face shape="logo" show="player" translation="0.0211 0.1775 0.5326" rotation="-0.00 -9.00 0" scale="0.17 0.17 1"/>
+        <face shape="generic" show="generic" translation="0.6389 0.1775 0.4674" rotation="-0.00 171.00 0" scale="0.17 0.17 1"/>
+        <face shape="logo" show="player" translation="0.6389 0.1775 0.4674" rotation="-0.00 171.00 0" scale="0.17 0.17 1"/>
+        <face shape="generic" show="generic" translation="0.5671 1.4150 -0.2714" rotation="-0.00 14.00 0" scale="0.27 0.27 1"/>
+        <face shape="logo" show="player" translation="0.5671 1.4150 -0.2714" rotation="-0.00 14.00 0" scale="0.27 0.27 1"/>
+        <face shape="generic" show="generic" translation="0.5529 1.4150 -0.3286" rotation="-0.00 -166.00 0" scale="0.27 0.27 1"/>
+        <face shape="logo" show="player" translation="0.5529 1.4150 -0.3286" rotation="-0.00 -166.00 0" scale="0.27 0.27 1"/>
+    </officeLogo>
+    <officeAward root="itemRoot" translation="0 0 0" rotation="0 0 0">
+        <line text="{firm}" translation="0.4064 0.1775 0.5929" rotation="-0.00 -9.00 0" size="0.055" width="0.56" materialNode="letters"/>
+        <line text="{firm}" translation="0.2536 0.1775 0.4071" rotation="-0.00 171.00 0" size="0.055" width="0.56" materialNode="letters"/>
+        <line text="{firm}" translation="0.5670 1.2430 -0.2721" rotation="-0.00 14.00 0" size="0.032" width="0.33" materialNode="letters"/>
+        <line text="{firm}" translation="0.5530 1.2430 -0.3279" rotation="-0.00 -166.00 0" size="0.032" width="0.33" materialNode="letters"/>
+    </officeAward>
+    <officeBeacon flash="flash" spin="spin" frameMs="80" name="beacon"/>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="letters" node="0>0|2"/>
+        <i3dMapping id="flash" node="0>0|3"/>
+        <i3dMapping id="spin" node="0>0|4"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+    </i3dMappings>
+</placeable>

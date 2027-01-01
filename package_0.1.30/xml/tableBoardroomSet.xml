@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeTableSet">
+    <storeData>
+        <name>Oval boardroom table, in use</name>
+        <functions><function>Contractor office furniture</function></functions>
+        <image>images/tableBoardroomSet.dds</image>
+        <price>2600</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/tableBoardroomSet.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeTimberConfigurations title="Wood">
+        <officeTimberConfiguration name="Mahogany" color="0.1166 0.0189 0.0066" saveId="officeTimber1"/>
+        <officeTimberConfiguration name="Dark walnut" color="0.0738 0.0303 0.0119" saveId="officeTimber2" isDefault="true"/>
+        <officeTimberConfiguration name="Antique oak" color="0.2932 0.1332 0.0385" saveId="officeTimber3"/>
+    </officeTimberConfigurations>
+    <officeColour>
+        <face node="timber" kind="officeTimber"/>
+    </officeColour>
+    <officeMap node="mapFace"/>
+    <officeLand root="itemRoot" board="0.8" height="0.7578" flat="true"/>
+    <officeLogo root="itemRoot">
+        <face shape="mugGeneric" show="generic" translation="-1.38 0.757 0.3" rotation="0 150 0" scale="1 1 1"/>
+        <face shape="mugLogo" show="player" translation="-1.38 0.757 0.3" rotation="0 150 0" scale="1 1 1"/>
+        <face shape="mugGeneric" show="generic" translation="-1.38 0.757 0.3" rotation="0 330 0" scale="1 1 1"/>
+        <face shape="mugLogo" show="player" translation="-1.38 0.757 0.3" rotation="0 330 0" scale="1 1 1"/>
+        <face shape="mugGeneric" show="generic" translation="-0.8 0.757 -0.55" rotation="0 170 0" scale="1 1 1"/>
+        <face shape="mugLogo" show="player" translation="-0.8 0.757 -0.55" rotation="0 170 0" scale="1 1 1"/>
+        <face shape="mugGeneric" show="generic" translation="-0.8 0.757 -0.55" rotation="0 350 0" scale="1 1 1"/>
+        <face shape="mugLogo" show="player" translation="-0.8 0.757 -0.55" rotation="0 350 0" scale="1 1 1"/>
+        <face shape="mugGeneric" show="generic" translation="1.02 0.757 0.56" rotation="0 15 0" scale="1 1 1"/>
+        <face shape="mugLogo" show="player" translation="1.02 0.757 0.56" rotation="0 15 0" scale="1 1 1"/>
+        <face shape="mugGeneric" show="generic" translation="1.02 0.757 0.56" rotation="0 195 0" scale="1 1 1"/>
+        <face shape="mugLogo" show="player" translation="1.02 0.757 0.56" rotation="0 195 0" scale="1 1 1"/>
+        <face shape="mugGeneric" show="generic" translation="1.62 0.757 -0.18" rotation="0 -30 0" scale="1 1 1"/>
+        <face shape="mugLogo" show="player" translation="1.62 0.757 -0.18" rotation="0 -30 0" scale="1 1 1"/>
+        <face shape="mugGeneric" show="generic" translation="1.62 0.757 -0.18" rotation="0 150 0" scale="1 1 1"/>
+        <face shape="mugLogo" show="player" translation="1.62 0.757 -0.18" rotation="0 150 0" scale="1 1 1"/>
+        <face shape="generic" show="generic" translation="0.7 0.7585 -0.57" rotation="-90 14 0" scale="0.078 0.078 1"/>
+        <face shape="logo" show="player" translation="0.7 0.7585 -0.57" rotation="-90 14 0" scale="0.078 0.078 1"/>
+        <face shape="generic" show="generic" translation="1.0388 0.7586 -0.0885" rotation="-90 -9 0" scale="0.028 0.028 1"/>
+        <face shape="logo" show="player" translation="1.0388 0.7586 -0.0885" rotation="-90 -9 0" scale="0.028 0.028 1"/>
+    </officeLogo>
+    <officeAward root="itemRoot" translation="1.0354 0.7586 -0.0673" rotation="-90 -9 0">
+        <line text="{firm}" height="-0.0040" size="0.0095" width="0.19"/>
+    </officeAward>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+        <i3dMapping id="timber" node="0>0|0"/>
+        <i3dMapping id="mapFace" node="0>0|19"/>
+    </i3dMappings>
+</placeable>

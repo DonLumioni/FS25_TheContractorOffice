@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeBrew">
+    <storeData>
+        <name>Coffee machine and cabinet</name>
+        <functions><function>A cupboard with a coffee machine, a kettle and mugs with your company logo. Stand next to it to make a brew.</function></functions>
+        <image>images/coffeeStation.dds</image>
+        <price>150</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/coffeeStation.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeCabinetConfigurations title="Cupboard colour">
+        <officeCabinetConfiguration name="Cream" color="0.6524 0.5860 0.4098" saveId="officeCabinet1"/>
+        <officeCabinetConfiguration name="White" color="0.8122 0.8122 0.7818" saveId="officeCabinet2"/>
+        <officeCabinetConfiguration name="Sage green" color="0.2271 0.3112 0.1975" saveId="officeCabinet3" isDefault="true"/>
+        <officeCabinetConfiguration name="Navy" color="0.0210 0.0415 0.1062" saveId="officeCabinet4"/>
+        <officeCabinetConfiguration name="Graphite" color="0.0582 0.0658 0.0738" saveId="officeCabinet5"/>
+        <officeCabinetConfiguration name="Oak" color="0.5989 0.4098 0.2120" saveId="officeCabinet6"/>
+    </officeCabinetConfigurations>
+    <officeColour>
+        <face node="cabinet" kind="officeCabinet"/>
+    </officeColour>
+    <officeLogo root="itemRoot">
+        <face shape="mugGeneric" show="generic" translation="-0.01 0.923 0.125" rotation="0 0 0" scale="1 1 1"/>
+        <face shape="mugLogo" show="player" translation="-0.01 0.923 0.125" rotation="0 0 0" scale="1 1 1"/>
+        <face shape="mugGeneric" show="generic" translation="0.115 0.923 0.165" rotation="0 0 0" scale="1 1 1"/>
+        <face shape="mugLogo" show="player" translation="0.115 0.923 0.165" rotation="0 0 0" scale="1 1 1"/>
+        <face shape="mugGeneric" show="generic" translation="0.255 0.923 0.185" rotation="0 0 0" scale="1 1 1"/>
+        <face shape="mugLogo" show="player" translation="0.255 0.923 0.185" rotation="0 0 0" scale="1 1 1"/>
+        <face shape="mugGeneric" show="generic" translation="-0.215 0.948 0.156" rotation="0 0 0" scale="1 1 1"/>
+        <face shape="mugLogo" show="player" translation="-0.215 0.948 0.156" rotation="0 0 0" scale="1 1 1"/>
+    </officeLogo>
+    <officeBrew pour="pour" kettle="steamKettle" cup="steamCup">
+        <sounds>
+            <brew file="sounds/makeBrew.ogg" linkNode="itemRoot" innerRadius="1.5" outerRadius="9" loops="1" fadeOut="0.1">
+                <volume indoor="0.6" outdoor="0.6"/>
+            </brew>
+        </sounds>
+    </officeBrew>
+    <triggerMarkers>
+        <triggerMarker node="marker" filename="i3d/markerBrew.i3d"/>
+    </triggerMarkers>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+        <i3dMapping id="cabinet" node="0>0|0"/>
+        <i3dMapping id="pour" node="0>0|10"/>
+        <i3dMapping id="steamKettle" node="0>0|11"/>
+        <i3dMapping id="steamCup" node="0>0|12"/>
+        <i3dMapping id="marker" node="0>0|13"/>
+    </i3dMappings>
+</placeable>

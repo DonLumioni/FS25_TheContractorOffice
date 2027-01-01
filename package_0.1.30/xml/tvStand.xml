@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeTv">
+    <storeData>
+        <name>Television stand</name>
+        <functions><function>Stand in front of it to change the channel: farm photos, two more channels and your own pictures. After the last one it goes off.</function></functions>
+        <image>images/tvStand.dds</image>
+        <price>100</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/tvStand.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeTv node="tvPicture" ownTranslation="0 0.983 -0.0160" ownSize="1.01 0.555">
+        <channel name="Farm photos">
+            <picture filename="images/art/tvp_harvest.dds"/>
+            <picture filename="images/art/tvp_yardshed.dds"/>
+            <picture filename="images/art/tvp_forager.dds"/>
+            <picture filename="images/art/tvp_baler.dds"/>
+            <picture filename="images/art/tvp_plough.dds"/>
+            <picture filename="images/art/tvp_lexion.dds"/>
+            <picture filename="images/art/tvp_yardair.dds"/>
+            <picture filename="images/art/tvp_cultivator.dds"/>
+            <picture filename="images/art/tvp_silage.dds"/>
+            <picture filename="images/art/tvp_sprayer.dds"/>
+            <picture filename="images/art/tvp_yardgate.dds"/>
+        </channel>
+        <channel name="Harvest live">
+            <picture filename="images/art/s_match.dds"/>
+        </channel>
+        <channel name="Farming today">
+            <picture filename="images/art/tv_harvest.dds"/>
+            <picture filename="images/art/tv_plough.dds"/>
+            <picture filename="images/art/tv_lexion.dds"/>
+            <picture filename="images/art/tv_cultivator.dds"/>
+            <picture filename="images/art/tv_baler.dds"/>
+            <picture filename="images/art/tv_sprayer.dds"/>
+            <picture filename="images/art/tv_forager.dds"/>
+        </channel>
+        <channel name="Your own pictures" isOwn="true">
+            <picture filename="images/art/tvo_help.dds"/>
+        </channel>
+    </officeTv>
+    <triggerMarkers>
+        <triggerMarker node="marker" filename="i3d/markerTv.i3d"/>
+    </triggerMarkers>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+        <i3dMapping id="tvPicture" node="0>0|3"/>
+        <i3dMapping id="marker" node="0>4"/>
+    </i3dMappings>
+</placeable>

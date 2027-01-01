@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeControl">
+    <storeData>
+        <name>Control Centre wall screen, large</name>
+        <functions><function>A 2.4 m wide screen for the office wall. With The Contractors Control Centre it shows the most urgent jobs on your fields and a map, and opens the full view when you stand in front of it. Without that mod it shows the job list of The Contractor.</function></functions>
+        <image>images/controlScreenLarge.dds</image>
+        <price>750</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/controlScreenLarge.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeBoard root="itemRoot" layout="control" translation="0 1.74 0.0500" width="2.4" height="1.3500"/>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+    </i3dMappings>
+</placeable>

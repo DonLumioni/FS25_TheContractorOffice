@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeBuilding">
+    <storeData>
+        <name>Large empty office</name>
+        <functions><function>An empty office, 14 x 10 m, with a boardroom, a staff room and your company name over the door. Furnish it with The Contractor Office. Customise: pick brick, larch, render or stone for the outside.</function></functions>
+        <image>images/officeBuilding.dds</image>
+        <price>85000</price>
+        <dailyUpkeep>15</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <officeWallsConfigurations title="Outside walls">
+        <officeWallsConfiguration name="Red brick" color="0.3112 0.0658 0.0303" saveId="officeWalls1" isDefault="true"/>
+        <officeWallsConfiguration name="Buff brick" color="0.5605 0.3787 0.1768" saveId="officeWalls2"/>
+        <officeWallsConfiguration name="Larch cladding" color="0.5234 0.2195 0.0658" saveId="officeWalls3"/>
+        <officeWallsConfiguration name="Black timber cladding" color="0.0210 0.0199 0.0189" saveId="officeWalls4"/>
+        <officeWallsConfiguration name="White render" color="0.8122 0.7969 0.7372" saveId="officeWalls5"/>
+        <officeWallsConfiguration name="Cream render" color="0.7372 0.6253 0.4098" saveId="officeWalls6"/>
+        <officeWallsConfiguration name="Natural stone" color="0.3787 0.3297 0.2428" saveId="officeWalls7"/>
+    </officeWallsConfigurations>
+    <officeColour><face node="walls" kind="officeWalls" hasNormal="true"/></officeColour>
+    <base>
+        <filename>i3d/officeBuilding.i3d</filename>
+        <canBeDeleted>true</canBeDeleted>
+    </base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <clearAreas><clearArea startNode="clearStart" widthNode="clearWidth" heightNode="clearHeight"/></clearAreas>
+    <leveling requireLeveling="true" maxSmoothDistance="5" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas><levelArea startNode="levelStart" widthNode="levelWidth" heightNode="levelHeight" groundType="concrete"/></levelAreas>
+    </leveling>
+    <indoorAreas><indoorArea startNode="indoorStart" widthNode="indoorWidth" heightNode="indoorHeight"/></indoorAreas>
+    <tipOcclusionUpdateAreas><tipOcclusionUpdateArea startNode="updateStart" endNode="updateEnd"/></tipOcclusionUpdateAreas>
+    <ai><updateAreas><updateArea startNode="updateStart" endNode="updateEnd"/></updateAreas></ai>
+    <lights>
+        <group triggerNode="lightTrigger"/>
+        <group activateTime="18:00" deactivateTime="07:00"/>
+        <realLights>
+            <low>
+                <light node="lowLight1" groupIndex="1"/>
+                <light node="lowLight2" groupIndex="1"/>
+                <light node="lowLight3" groupIndex="1"/>
+                <light node="glowLow" groupIndex="1"/>
+                <light node="glowPorchLow" groupIndex="2"/>
+            </low>
+            <high>
+                <light node="light1" groupIndex="1"/>
+                <light node="light2" groupIndex="1"/>
+                <light node="light3" groupIndex="1"/>
+                <light node="light4" groupIndex="1"/>
+                <light node="light5" groupIndex="1"/>
+                <light node="light6" groupIndex="1"/>
+                <light node="glowHigh" groupIndex="1"/>
+                <light node="porchLight" groupIndex="2"/>
+                <light node="glowPorch" groupIndex="2"/>
+            </high>
+        </realLights>
+    </lights>
+    <animatedObjects>
+        <animatedObject saveId="officeBoardroomDoor">
+            <animation duration="1.2"><part node="boardroomDoor"><keyFrame time="0" rotation="0 0 0"/><keyFrame time="1.2" rotation="0 84 0"/></part></animation>
+            <controls triggerNode="boardroomTrigger" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate"/>
+        </animatedObject>
+        <animatedObject saveId="officeStaffDoor">
+            <animation duration="1.2"><part node="staffDoor"><keyFrame time="0" rotation="0 0 0"/><keyFrame time="1.2" rotation="0 95 0"/></part></animation>
+            <controls triggerNode="staffTrigger" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate"/>
+        </animatedObject>
+        <animatedObject saveId="officeFrontDoors">
+            <animation duration="1.2"><part node="frontLeft"><keyFrame time="0" rotation="0 0 0"/><keyFrame time="1.2" rotation="0 95 0"/></part><part node="frontRight"><keyFrame time="0" rotation="0 0 0"/><keyFrame time="1.2" rotation="0 -95 0"/></part></animation>
+            <controls triggerNode="frontTrigger" posAction="ACTIVATE_HANDTOOL" posText="action_openGate" negText="action_closeGate"/>
+        </animatedObject>
+    </animatedObjects>
+    <officeLogo root="itemRoot">
+        <face shape="generic" show="generic" translation="-1.3608 3.08 6.623" rotation="0 0 0" scale="0.4992 0.4992 1"/>
+        <face shape="logo" show="player" translation="-1.3608 3.08 6.623" rotation="0 0 0" scale="0.4992 0.4992 1"/>
+    </officeLogo>
+    <officeAward root="itemRoot" translation="0.32 3.08 6.623" rotation="0 0 0">
+        <line text="{firm}" height="0.019" size="0.2624" width="2.43" materialNode="signGold"/>
+    </officeAward>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="boardroomDoor" node="0>4"/>
+        <i3dMapping id="staffDoor" node="0>5"/>
+        <i3dMapping id="frontLeft" node="0>6"/>
+        <i3dMapping id="frontRight" node="0>7"/>
+        <i3dMapping id="boardroomTrigger" node="0>8"/>
+        <i3dMapping id="staffTrigger" node="0>9"/>
+        <i3dMapping id="frontTrigger" node="0>10"/>
+        <i3dMapping id="lightTrigger" node="0>11"/>
+        <i3dMapping id="levelStart" node="0>12"/>
+        <i3dMapping id="clearStart" node="0>13"/>
+        <i3dMapping id="indoorStart" node="0>14"/>
+        <i3dMapping id="testAreaStart" node="0>15"/>
+        <i3dMapping id="updateStart" node="0>16"/>
+        <i3dMapping id="glowHigh" node="0>18|0"/>
+        <i3dMapping id="glowLow" node="0>18|1"/>
+        <i3dMapping id="glowPorch" node="0>18|2"/>
+        <i3dMapping id="glowPorchLow" node="0>18|3"/>
+        <i3dMapping id="levelWidth" node="0>12|0"/>
+        <i3dMapping id="levelHeight" node="0>12|1"/>
+        <i3dMapping id="clearWidth" node="0>13|0"/>
+        <i3dMapping id="clearHeight" node="0>13|1"/>
+        <i3dMapping id="indoorWidth" node="0>14|0"/>
+        <i3dMapping id="indoorHeight" node="0>14|1"/>
+        <i3dMapping id="walls" node="0>0|0"/>
+        <i3dMapping id="testAreaEnd" node="0>15|0"/>
+        <i3dMapping id="updateEnd" node="0>16|0"/>
+        <i3dMapping id="signGold" node="0>0|11"/>
+        <i3dMapping id="light1" node="0>17|0"/>
+        <i3dMapping id="light2" node="0>17|1"/>
+        <i3dMapping id="light3" node="0>17|2"/>
+        <i3dMapping id="light4" node="0>17|3"/>
+        <i3dMapping id="light5" node="0>17|4"/>
+        <i3dMapping id="light6" node="0>17|5"/>
+        <i3dMapping id="lowLight1" node="0>17|6"/>
+        <i3dMapping id="lowLight2" node="0>17|7"/>
+        <i3dMapping id="lowLight3" node="0>17|8"/>
+        <i3dMapping id="porchLight" node="0>17|9"/>
+    </i3dMappings>
+</placeable>

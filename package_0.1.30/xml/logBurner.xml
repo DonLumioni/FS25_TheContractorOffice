@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeFire">
+    <storeData>
+        <name>Log burner</name>
+        <functions><function>A log burner with a glowing, crackling fire on a slate hearth, with a log store beside it. Stand next to it to light it or put it out. The pipe reaches a 3 m ceiling. In the chill-out building it carries on out through the roof, and smokes.</function></functions>
+        <image>images/logBurner.dds</image>
+        <price>850</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/logBurner.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeFire flames="flames" light="fireLight" cold="cold" flue="flueSmoke" canSwitch="true">
+        <sounds>
+            <crackle file="sounds/fireCrackle.ogg" linkNode="itemRoot" innerRadius="1.5" outerRadius="11" loops="0" fadeOut="0.4">
+                <volume indoor="0.55" outdoor="0.55"/>
+            </crackle>
+        </sounds>
+    </officeFire>
+    <triggerMarkers>
+        <triggerMarker node="marker" filename="i3d/markerFire.i3d"/>
+    </triggerMarkers>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+        <i3dMapping id="flames" node="0>0|6"/>
+        <i3dMapping id="cold" node="0>0|7"/>
+        <i3dMapping id="flueSmoke" node="0>0|8"/>
+        <i3dMapping id="fireLight" node="0>0|9"/>
+        <i3dMapping id="marker" node="0>0|10"/>
+    </i3dMappings>
+</placeable>

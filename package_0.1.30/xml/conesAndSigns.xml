@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeWorkSign">
+    <storeData>
+        <name>Cones and old signs</name>
+        <functions><function>Worn cones, a folding work sign with your logo, a red triangle, a wide load board and sandbags. Choose the wording of the work sign.</function></functions>
+        <image>images/conesAndSigns.dds</image>
+        <price>220</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/conesAndSigns.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeLogo root="itemRoot">
+        <face shape="generic" show="generic" translation="-0.5994 0.9306 -0.0974" rotation="-11.00 14.00 0" scale="0.345 0.345 1"/>
+        <face shape="logo" show="player" translation="-0.5994 0.9306 -0.0974" rotation="-11.00 14.00 0" scale="0.345 0.345 1"/>
+        <face shape="generic" show="generic" translation="-0.6406 0.9306 -0.2626" rotation="-11.00 -166.00 0" scale="0.345 0.345 1"/>
+        <face shape="logo" show="player" translation="-0.6406 0.9306 -0.2626" rotation="-11.00 -166.00 0" scale="0.345 0.345 1"/>
+    </officeLogo>
+    <officeAward root="itemRoot" translation="0 0 0" rotation="0 0 0">
+        <line text="{firm}" translation="-0.5690 0.2673 0.0244" rotation="-11.00 14.00 0" size="0.05" width="0.64" materialNode="letters"/>
+        <line text="{firm}" translation="-0.6710 0.2673 -0.3844" rotation="-11.00 -166.00 0" size="0.05" width="0.64" materialNode="letters"/>
+    </officeAward>
+    <officeWordingConfigurations title="Wording">
+        <officeWordingConfiguration name="Contractors at work" saveId="conesAndSigns1" isDefault="true"/>
+        <officeWordingConfiguration name="Heavy plant crossing" saveId="conesAndSigns2"/>
+        <officeWordingConfiguration name="Mud on road" saveId="conesAndSigns3"/>
+        <officeWordingConfiguration name="Slow, vehicles turning" saveId="conesAndSigns4"/>
+        <officeWordingConfiguration name="Site traffic only" saveId="conesAndSigns5"/>
+        <officeWordingConfiguration name="Workshop open" saveId="conesAndSigns6"/>
+    </officeWordingConfigurations>
+    <officeSign>
+        <plate node="plate1"/>
+        <plate node="plate2"/>
+        <plate node="plate3"/>
+        <plate node="plate4"/>
+        <plate node="plate5"/>
+        <plate node="plate6"/>
+    </officeSign>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="letters" node="0>0|2"/>
+        <i3dMapping id="plate1" node="0>0|3"/>
+        <i3dMapping id="plate2" node="0>0|4"/>
+        <i3dMapping id="plate3" node="0>0|5"/>
+        <i3dMapping id="plate4" node="0>0|6"/>
+        <i3dMapping id="plate5" node="0>0|7"/>
+        <i3dMapping id="plate6" node="0>0|8"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+    </i3dMappings>
+</placeable>

@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<modDesc descVersion="116">
+    <author>DonLumioni</author>
+    <version>0.1.30.0</version>
+    <title><en>The Contractors Furniture</en></title>
+    <description><en>Furniture and decorations for a contractor's office, meeting room, staff room, kitchen and washroom. A compatible add-on for The Contractor by Ozz. The buildings are in The Contractors Yard.</en></description>
+    <iconFilename>icon.dds</iconFilename>
+    <multiplayer supported="true"/>
+    <storeItems>
+        <storeItem xmlFilename="xml/doorSign.xml"/>
+        <storeItem xmlFilename="xml/officeBuilding.xml"/>
+        <storeItem xmlFilename="xml/officeMedium.xml"/>
+        <storeItem xmlFilename="xml/officeSmall.xml"/>
+        <storeItem xmlFilename="xml/shedOfficeSmall.xml"/>
+        <storeItem xmlFilename="xml/shedOfficeLarge.xml"/>
+        <storeItem xmlFilename="xml/openOfficeMedium.xml"/>
+        <storeItem xmlFilename="xml/openOfficeLarge.xml"/>
+        <storeItem xmlFilename="xml/chillOut.xml"/>
+        <storeItem xmlFilename="xml/openChill.xml"/>
+        <storeItem xmlFilename="xml/shedBootRoom.xml"/>
+        <storeItem xmlFilename="xml/logBurner.xml"/>
+        <storeItem xmlFilename="xml/staffSideboard.xml"/>
+        <storeItem xmlFilename="xml/staffPlanner.xml"/>
+        <storeItem xmlFilename="xml/clockingIn.xml"/>
+        <storeItem xmlFilename="xml/coatPegs.xml"/>
+        <storeItem xmlFilename="xml/bootDrier.xml"/>
+        <storeItem xmlFilename="xml/firePit.xml"/>
+        <storeItem xmlFilename="xml/barbecue.xml"/>
+        <storeItem xmlFilename="xml/tyreTableLarge.xml"/>
+        <storeItem xmlFilename="xml/tyreTableSmall.xml"/>
+        <storeItem xmlFilename="xml/hayBaleSeat.xml"/>
+        <storeItem xmlFilename="xml/picnicBench.xml"/>
+        <storeItem xmlFilename="xml/yardSign.xml"/>
+        <storeItem xmlFilename="xml/oldBarriers.xml"/>
+        <storeItem xmlFilename="xml/beaconBox.xml"/>
+        <storeItem xmlFilename="xml/conesAndSigns.xml"/>
+        <storeItem xmlFilename="xml/toolChest.xml"/>
+        <storeItem xmlFilename="xml/workBench.xml"/>
+        <storeItem xmlFilename="xml/adsShelf.xml"/>
+        <storeItem xmlFilename="xml/adsShelfOak.xml"/>
+        <storeItem xmlFilename="xml/oilStore.xml"/>
+        <storeItem xmlFilename="xml/partsCounter.xml"/>
+        <storeItem xmlFilename="xml/certificateWall.xml"/>
+        <storeItem xmlFilename="xml/dartBoard.xml"/>
+        <storeItem xmlFilename="xml/jukebox.xml"/>
+        <storeItem xmlFilename="xml/officeDesk.xml"/>
+        <storeItem xmlFilename="xml/officeDeskComputer.xml"/>
+        <storeItem xmlFilename="xml/officeDeskCorner.xml"/>
+        <storeItem xmlFilename="xml/receptionDesk.xml"/>
+        <storeItem xmlFilename="xml/officeChair.xml"/>
+        <storeItem xmlFilename="xml/computer.xml"/>
+        <storeItem xmlFilename="xml/laptop.xml"/>
+        <storeItem xmlFilename="xml/filingCabinet.xml"/>
+        <storeItem xmlFilename="xml/bookcase.xml"/>
+        <storeItem xmlFilename="xml/cupboard.xml"/>
+        <storeItem xmlFilename="xml/printer.xml"/>
+        <storeItem xmlFilename="xml/wasteBin.xml"/>
+        <storeItem xmlFilename="xml/radioBase.xml"/>
+        <storeItem xmlFilename="xml/keyCabinet.xml"/>
+        <storeItem xmlFilename="xml/tableRound.xml"/>
+        <storeItem xmlFilename="xml/tableRoundMap.xml"/>
+        <storeItem xmlFilename="xml/tableSix.xml"/>
+        <storeItem xmlFilename="xml/tableSolid.xml"/>
+        <storeItem xmlFilename="xml/tableBoardroom.xml"/>
+        <storeItem xmlFilename="xml/tableBoardroomSet.xml"/>
+        <storeItem xmlFilename="xml/tableEightMap.xml"/>
+        <storeItem xmlFilename="xml/meetingChair.xml"/>
+        <storeItem xmlFilename="xml/whiteboard.xml"/>
+        <storeItem xmlFilename="xml/wallTv.xml"/>
+        <storeItem xmlFilename="xml/noticeboard.xml"/>
+        <storeItem xmlFilename="xml/wallMap.xml"/>
+        <storeItem xmlFilename="xml/jobBoard.xml"/>
+        <storeItem xmlFilename="xml/weatherScreen.xml"/>
+        <storeItem xmlFilename="xml/computerDesk.xml"/>
+        <storeItem xmlFilename="xml/financeDesk.xml"/>
+        <storeItem xmlFilename="xml/controlScreenLarge.xml"/>
+        <storeItem xmlFilename="xml/controlScreen.xml"/>
+        <storeItem xmlFilename="xml/controlScreenHarvest.xml"/>
+        <storeItem xmlFilename="xml/controlScreenCare.xml"/>
+        <storeItem xmlFilename="xml/controlWallPanel.xml"/>
+        <storeItem xmlFilename="xml/controlDesk.xml"/>
+        <storeItem xmlFilename="xml/controlCarpet.xml"/>
+        <storeItem xmlFilename="xml/suppliesScreen.xml"/>
+        <storeItem xmlFilename="xml/storesScreen.xml"/>
+        <storeItem xmlFilename="xml/sofaL.xml"/>
+        <storeItem xmlFilename="xml/sofaTwo.xml"/>
+        <storeItem xmlFilename="xml/sofaThree.xml"/>
+        <storeItem xmlFilename="xml/armchair.xml"/>
+        <storeItem xmlFilename="xml/coffeeTable.xml"/>
+        <storeItem xmlFilename="xml/tyreTable.xml"/>
+        <storeItem xmlFilename="xml/sideTable.xml"/>
+        <storeItem xmlFilename="xml/tvStand.xml"/>
+        <storeItem xmlFilename="xml/floorTv.xml"/>
+        <storeItem xmlFilename="xml/poolTable.xml"/>
+        <storeItem xmlFilename="xml/cueStand.xml"/>
+        <storeItem xmlFilename="xml/rug.xml"/>
+        <storeItem xmlFilename="xml/lockers.xml"/>
+        <storeItem xmlFilename="xml/ppeStation.xml"/>
+        <storeItem xmlFilename="xml/kitchenRun.xml"/>
+        <storeItem xmlFilename="xml/fridge.xml"/>
+        <storeItem xmlFilename="xml/cooker.xml"/>
+        <storeItem xmlFilename="xml/sinkUnit.xml"/>
+        <storeItem xmlFilename="xml/baseUnit.xml"/>
+        <storeItem xmlFilename="xml/worktop.xml"/>
+        <storeItem xmlFilename="xml/kettleUnit.xml"/>
+        <storeItem xmlFilename="xml/microwaveUnit.xml"/>
+        <storeItem xmlFilename="xml/coffeeStation.xml"/>
+        <storeItem xmlFilename="xml/waterCooler.xml"/>
+        <storeItem xmlFilename="xml/diningTable.xml"/>
+        <storeItem xmlFilename="xml/diningChair.xml"/>
+        <storeItem xmlFilename="xml/plant.xml"/>
+        <storeItem xmlFilename="xml/wallClock.xml"/>
+        <storeItem xmlFilename="xml/coatStand.xml"/>
+        <storeItem xmlFilename="xml/wallPictures.xml"/>
+        <storeItem xmlFilename="xml/wallPicturesTwo.xml"/>
+        <storeItem xmlFilename="xml/wallPicturesYard.xml"/>
+        <storeItem xmlFilename="xml/photoLarge.xml"/>
+        <storeItem xmlFilename="xml/signCornhill.xml"/>
+        <storeItem xmlFilename="xml/extinguisher.xml"/>
+        <storeItem xmlFilename="xml/firstAid.xml"/>
+        <storeItem xmlFilename="xml/trophies.xml"/>
+        <storeItem xmlFilename="xml/tractorDisplay.xml"/>
+        <storeItem xmlFilename="xml/signOffice.xml"/>
+        <storeItem xmlFilename="xml/signBriefing.xml"/>
+        <storeItem xmlFilename="xml/signStaff.xml"/>
+        <storeItem xmlFilename="xml/signToilet.xml"/>
+        <storeItem xmlFilename="xml/signContracting.xml"/>
+        <storeItem xmlFilename="xml/wallSolid.xml"/>
+        <storeItem xmlFilename="xml/wallShort.xml"/>
+        <storeItem xmlFilename="xml/wallWindow.xml"/>
+        <storeItem xmlFilename="xml/wallDoor.xml"/>
+        <storeItem xmlFilename="xml/screenLow.xml"/>
+        <storeItem xmlFilename="xml/toiletCubicle.xml"/>
+        <storeItem xmlFilename="xml/toiletRoom.xml"/>
+        <storeItem xmlFilename="xml/washbasin.xml"/>
+        <storeItem xmlFilename="xml/tableRoundWood.xml"/>
+        <storeItem xmlFilename="xml/wallPanel.xml"/>
+        <storeItem xmlFilename="xml/wallPanelShort.xml"/>
+        <storeItem xmlFilename="xml/wallPanelWindow.xml"/>
+        <storeItem xmlFilename="xml/wallPanelDoor.xml"/>
+        <storeItem xmlFilename="xml/wallBrick.xml"/>
+        <storeItem xmlFilename="xml/wallBrickShort.xml"/>
+        <storeItem xmlFilename="xml/wallBrickWindow.xml"/>
+        <storeItem xmlFilename="xml/wallBrickDoor.xml"/>
+        <storeItem xmlFilename="xml/kitchenDresser.xml"/>
+        <storeItem xmlFilename="xml/kitchenDrawers.xml"/>
+        <storeItem xmlFilename="xml/rangeCooker.xml"/>
+        <storeItem xmlFilename="xml/butlerSink.xml"/>
+        <storeItem xmlFilename="xml/fridgeCream.xml"/>
+        <storeItem xmlFilename="xml/workwearRack.xml"/>
+        <storeItem xmlFilename="xml/toiletPan.xml"/>
+    </storeItems>
+    <constructionCategories>
+        <tab categoryName="buildings" name="contractorOffice" title="The Contractors Furniture"/>
+    </constructionCategories>
+    <placeableSpecializations>
+        <specialization name="officeClock" className="PlaceableOfficeClock" filename="scripts/PlaceableOfficeClock.lua"/>
+        <specialization name="officeMap" className="PlaceableOfficeMap" filename="scripts/PlaceableOfficeMap.lua"/>
+        <specialization name="officeColour" className="PlaceableOfficeColour" filename="scripts/PlaceableOfficeColour.lua"/>
+        <specialization name="officeLogo" className="PlaceableOfficeLogo" filename="scripts/PlaceableOfficeLogo.lua"/>
+        <specialization name="officeLand" className="PlaceableOfficeLand" filename="scripts/PlaceableOfficeLand.lua"/>
+        <specialization name="officeAward" className="PlaceableOfficeAward" filename="scripts/PlaceableOfficeAward.lua"/>
+        <specialization name="officeWeather" className="PlaceableOfficeWeather" filename="scripts/PlaceableOfficeWeather.lua"/>
+        <specialization name="officeWorkshop" className="PlaceableOfficeWorkshop" filename="scripts/PlaceableOfficeWorkshop.lua"/>
+        <specialization name="officeShelf" className="PlaceableOfficeShelf" filename="scripts/PlaceableOfficeShelf.lua"/>
+        <specialization name="officeTractorSound" className="PlaceableOfficeTractorSound" filename="scripts/PlaceableOfficeTractorSound.lua"/>
+        <specialization name="officeBoard" className="PlaceableOfficeBoard" filename="scripts/PlaceableOfficeBoard.lua"/>
+        <specialization name="officeTv" className="PlaceableOfficeTv" filename="scripts/PlaceableOfficeTv.lua"/>
+        <specialization name="officeFurnished" className="PlaceableOfficeFurnished" filename="scripts/PlaceableOfficeFurnished.lua"/>
+        <specialization name="officeSeat" className="PlaceableOfficeSeat" filename="scripts/PlaceableOfficeSeat.lua"/>
+        <specialization name="officeRadio" className="PlaceableOfficeRadio" filename="scripts/PlaceableOfficeRadio.lua"/>
+        <specialization name="officeFire" className="PlaceableOfficeFire" filename="scripts/PlaceableOfficeFire.lua"/>
+        <specialization name="officeTeam" className="PlaceableOfficeTeam" filename="scripts/PlaceableOfficeTeam.lua"/>
+        <specialization name="officeBrew" className="PlaceableOfficeBrew" filename="scripts/PlaceableOfficeBrew.lua"/>
+        <specialization name="officeCertificates" className="PlaceableOfficeCertificates" filename="scripts/PlaceableOfficeCertificates.lua"/>
+        <specialization name="officeSign" className="PlaceableOfficeSign" filename="scripts/PlaceableOfficeSign.lua"/>
+        <specialization name="officeControl" className="PlaceableOfficeControl" filename="scripts/PlaceableOfficeControl.lua"/>
+        <specialization name="officeBeacon" className="PlaceableOfficeBeacon" filename="scripts/PlaceableOfficeBeacon.lua"/>
+    </placeableSpecializations>
+    <placeableTypes>
+        <type name="officeWorkSign" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeSign"/><specialization name="officeLogo"/><specialization name="officeAward"/></type>
+        <type name="officeBeacon" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeLogo"/><specialization name="officeAward"/><specialization name="officeBeacon"/></type>
+        <type name="officePlain" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/></type>
+        <type name="officeRoom" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="animatedObjects"/></type>
+        <type name="officeClock" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeClock"/></type>
+        <type name="officeMap" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeMap"/><specialization name="officeLand"/></type>
+        <type name="officeColour" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeColour"/></type>
+        <type name="officeLogo" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeColour"/><specialization name="officeLogo"/></type>
+        <type name="officeClockLogo" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeClock"/><specialization name="officeLogo"/></type>
+        <type name="officeAward" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeAward"/></type>
+        <type name="officeWeather" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeWeather"/></type>
+        <type name="officeTrophies" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeColour"/><specialization name="officeLogo"/><specialization name="officeAward"/></type>
+        <type name="officeTableSet" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeColour"/><specialization name="officeMap"/><specialization name="officeLand"/><specialization name="officeLogo"/><specialization name="officeAward"/></type>
+        <type name="officeWardrobe" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="wardrobe"/><specialization name="triggerMarkers"/></type>
+        <type name="officeLogoWardrobe" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeColour"/><specialization name="officeLogo"/><specialization name="wardrobe"/><specialization name="triggerMarkers"/></type>
+        <type name="officeColourWardrobe" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeColour"/><specialization name="wardrobe"/><specialization name="triggerMarkers"/></type>
+        <type name="officeAwardWardrobe" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeColour"/><specialization name="officeLogo"/><specialization name="officeAward"/><specialization name="wardrobe"/><specialization name="triggerMarkers"/></type>
+        <type name="officeShelf" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeShelf"/><specialization name="triggerMarkers"/></type>
+        <type name="officeWorkshop" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeWorkshop"/><specialization name="triggerMarkers"/></type>
+        <type name="officeTractorAward" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeAward"/><specialization name="officeTractorSound"/><specialization name="triggerMarkers"/></type>
+        <type name="officeBoard" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeBoard"/></type>
+        <type name="officeControl" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeBoard"/><specialization name="officeControl"/></type>
+        <type name="officeControlDesk" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeColour"/><specialization name="officeLogo"/><specialization name="officeBoard"/><specialization name="officeControl"/></type>
+        <type name="officeScreenDesk" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeColour"/><specialization name="officeLogo"/><specialization name="officeBoard"/></type>
+        <type name="officeTv" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeTv"/><specialization name="triggerMarkers"/></type>
+        <type name="officeWeatherTv" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeWeather"/><specialization name="officeTv"/><specialization name="triggerMarkers"/></type>
+        <type name="officeLogoScreen" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeColour"/><specialization name="officeLogo"/><specialization name="officeBoard"/></type>
+        <type name="officeSeat" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeColour"/><specialization name="officeSeat"/></type>
+        <type name="officeRadio" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeRadio"/><specialization name="triggerMarkers"/></type>
+        <type name="officeFire" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeFire"/><specialization name="triggerMarkers"/></type>
+        <type name="officeBrew" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeColour"/><specialization name="officeLogo"/><specialization name="officeBrew"/><specialization name="triggerMarkers"/></type>
+        <type name="officeCertificates" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeCertificates"/></type>
+        <type name="officeTeam" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeColour"/><specialization name="officeTeam"/></type>
+        <type name="officeYardSign" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeLogo"/><specialization name="officeAward"/></type>
+        <type name="officeBuilding" parent="simplePlaceable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="officeColour"/><specialization name="officeLogo"/><specialization name="officeAward"/></type>
+        <type name="officeFurnished" parent="simplePlaceable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="officeColour"/><specialization name="officeLogo"/><specialization name="officeAward"/><specialization name="officeFurnished"/></type>
+        <type name="officeSign" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeSign"/></type>
+        <type name="officeRange" parent="placeable" className="Placeable" filename="$dataS/scripts/placeables/Placeable.lua"><specialization name="placement"/><specialization name="officeBrew"/><specialization name="triggerMarkers"/></type>
+    </placeableTypes>
+    <actions>
+        <action name="OFFICE_RADIO_NEXT" category="ONFOOT" axisType="HALF" ignoreComboMask="false"/>
+        <action name="OFFICE_RADIO_PREVIOUS" category="ONFOOT" axisType="HALF" ignoreComboMask="false"/>
+        <action name="OFFICE_SEAT_CHOOSE" category="ONFOOT" axisType="HALF" ignoreComboMask="false"/>
+    </actions>
+    <inputBinding>
+        <actionBinding action="OFFICE_RADIO_NEXT"><binding device="KB_MOUSE_DEFAULT" input="KEY_lshift KEY_n"/></actionBinding>
+        <actionBinding action="OFFICE_RADIO_PREVIOUS"><binding device="KB_MOUSE_DEFAULT" input="KEY_lshift KEY_b"/></actionBinding>
+        <actionBinding action="OFFICE_SEAT_CHOOSE"><binding device="KB_MOUSE_DEFAULT" input="KEY_lshift KEY_j"/></actionBinding>
+    </inputBinding>
+    <l10n>
+        <text name="input_OFFICE_RADIO_NEXT"><en>Office radio: next channel</en></text>
+        <text name="input_OFFICE_RADIO_PREVIOUS"><en>Office radio: previous channel</en></text>
+        <text name="input_OFFICE_SEAT_CHOOSE"><en>Office seats: staff may sit here, on or off</en></text>
+    </l10n>
+    <extraSourceFiles>
+        <sourceFile filename="scripts/OfficeRename.lua"/>
+        <sourceFile filename="scripts/OfficeSwitch.lua"/>
+        <sourceFile filename="scripts/OfficeWorkshopTab.lua"/>
+        <sourceFile filename="scripts/OfficeSeats.lua"/>
+    </extraSourceFiles>
+</modDesc>

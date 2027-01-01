@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeColour">
+    <storeData>
+        <name>Persian rug</name>
+        <functions><function>Contractor office furniture</function></functions>
+        <image>images/rug.dds</image>
+        <price>400</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/rug.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeRugConfigurations title="Rug colour">
+        <officeRugConfiguration name="Red" color="0.2874 0.0130 0.0103" saveId="officeRug1" isDefault="true"/>
+        <officeRugConfiguration name="Navy blue" color="0.0160 0.0319 0.1221" saveId="officeRug2"/>
+        <officeRugConfiguration name="Forest green" color="0.0160 0.0762 0.0369" saveId="officeRug3"/>
+        <officeRugConfiguration name="Charcoal" color="0.0482 0.0497 0.0545" saveId="officeRug4"/>
+        <officeRugConfiguration name="Cream" color="0.6172 0.5149 0.3231" saveId="officeRug5"/>
+        <officeRugConfiguration name="Terracotta" color="0.3916 0.0887 0.0273" saveId="officeRug6"/>
+    </officeRugConfigurations>
+    <officeColour>
+        <face node="rug" kind="officeRug"/>
+    </officeColour>
+    <i3dMappings>
+        <i3dMapping id="rug" node="0>0"/>
+        <i3dMapping id="testAreaStart" node="0>2"/>
+        <i3dMapping id="testAreaEnd" node="0>2|0"/>
+    </i3dMappings>
+</placeable>

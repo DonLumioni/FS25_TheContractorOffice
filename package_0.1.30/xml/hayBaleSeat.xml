@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeSeat">
+    <storeData>
+        <name>Hay bale seat with sheepskin</name>
+        <functions><function>A small bale with a sheepskin rug. Your Contractor staff sit here when they have nothing on.</function></functions>
+        <image>images/hayBaleSeat.dds</image>
+        <price>45</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/hayBaleSeat.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeSeats height="0.44" feet="0.44">
+        <seat translation="0 0.06" turn="0"/>
+    </officeSeats>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+    </i3dMappings>
+</placeable>

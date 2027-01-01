@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeColour">
+    <storeData>
+        <name>Kitchen unit with microwave</name>
+        <functions><function>Contractor office furniture</function></functions>
+        <image>images/microwaveUnit.dds</image>
+        <price>220</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/microwaveUnit.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeCabinetConfigurations title="Cupboard colour">
+        <officeCabinetConfiguration name="Cream" color="0.6524 0.5860 0.4098" saveId="officeCabinet1" isDefault="true"/>
+        <officeCabinetConfiguration name="White" color="0.8122 0.8122 0.7818" saveId="officeCabinet2"/>
+        <officeCabinetConfiguration name="Sage green" color="0.2271 0.3112 0.1975" saveId="officeCabinet3"/>
+        <officeCabinetConfiguration name="Navy" color="0.0210 0.0415 0.1062" saveId="officeCabinet4"/>
+        <officeCabinetConfiguration name="Graphite" color="0.0582 0.0658 0.0738" saveId="officeCabinet5"/>
+        <officeCabinetConfiguration name="Oak" color="0.5989 0.4098 0.2120" saveId="officeCabinet6"/>
+    </officeCabinetConfigurations>
+    <officeWorktopConfigurations title="Worktop">
+        <officeWorktopConfiguration name="Walnut" color="0.1636 0.0738 0.0303" saveId="officeWorktop1" isDefault="true"/>
+        <officeWorktopConfiguration name="Oak" color="0.5989 0.4098 0.2120" saveId="officeWorktop2"/>
+        <officeWorktopConfiguration name="Slate" color="0.0619 0.0697 0.0781" saveId="officeWorktop3"/>
+        <officeWorktopConfiguration name="White stone" color="0.6800 0.6661 0.6253" saveId="officeWorktop4"/>
+    </officeWorktopConfigurations>
+    <officeColour>
+        <face node="cream" kind="officeCabinet"/>
+        <face node="walnut" kind="officeWorktop"/>
+    </officeColour>
+    <i3dMappings>
+        <i3dMapping id="testAreaStart" node="0>7"/>
+        <i3dMapping id="testAreaEnd" node="0>7|0"/>
+        <i3dMapping id="cream" node="0>6"/>
+        <i3dMapping id="walnut" node="0>5"/>
+    </i3dMappings>
+</placeable>

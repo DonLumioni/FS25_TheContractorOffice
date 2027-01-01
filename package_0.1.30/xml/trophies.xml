@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="officeTrophies">
+    <storeData>
+        <name>Trophy cabinet</name>
+        <functions><function>Contractor office furniture</function></functions>
+        <image>images/trophies.dds</image>
+        <price>550</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>misc</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush><type>placeable</type><category>buildings</category><tab>contractorOffice</tab></brush>
+    </storeData>
+    <base><filename>i3d/trophies.i3d</filename></base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas><testArea startNode="testAreaStart" endNode="testAreaEnd"/></testAreas>
+    </placement>
+    <officeTimberConfigurations title="Wood">
+        <officeTimberConfiguration name="Mahogany" color="0.1166 0.0189 0.0066" saveId="officeTimber1"/>
+        <officeTimberConfiguration name="Dark walnut" color="0.0738 0.0303 0.0119" saveId="officeTimber2" isDefault="true"/>
+        <officeTimberConfiguration name="Antique oak" color="0.2932 0.1332 0.0385" saveId="officeTimber3"/>
+    </officeTimberConfigurations>
+    <officeColour>
+        <face node="timber" kind="officeTimber"/>
+    </officeColour>
+    <officeLogo root="itemRoot">
+        <face shape="generic" show="generic" translation="0 1.5023 0.0529" rotation="-9.1673 0 0" scale="0.056 0.056 1"/>
+        <face shape="logo" show="player" translation="0 1.5023 0.0529" rotation="-9.1673 0 0" scale="0.056 0.056 1"/>
+    </officeLogo>
+    <officeAward root="itemRoot" translation="0 1.4149 0.067" rotation="-9.1673 0 0">
+        <line text="Agricultural Contracting" height="0.0460" size="0.0135" width="0.33" materialNode="gold"/>
+        <line text="Excellence Award" height="0.0250" size="0.0135" width="0.33" materialNode="gold"/>
+        <line text="presented to" height="0.0050" size="0.0085" width="0.3" materialNode="gold"/>
+        <line text="{firm}" height="-0.0185" size="0.0190" width="0.33" materialNode="gold"/>
+        <line text="In recognition of first-class work" height="-0.0580" size="0.0088" width="0.33" materialNode="gold"/>
+        <line text="and service to the farming community" height="-0.0740" size="0.0088" width="0.33" materialNode="gold"/>
+        <line text="{year}" height="-0.0980" size="0.0105" width="0.3" materialNode="gold"/>
+    </officeAward>
+    <i3dMappings>
+        <i3dMapping id="itemRoot" node="0>"/>
+        <i3dMapping id="testAreaStart" node="0>3"/>
+        <i3dMapping id="testAreaEnd" node="0>3|0"/>
+        <i3dMapping id="timber" node="0>0|0"/>
+        <i3dMapping id="gold" node="0>0|8"/>
+    </i3dMappings>
+</placeable>
