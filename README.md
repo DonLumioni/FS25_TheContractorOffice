@@ -1,6 +1,6 @@
 # The Contractors Furniture (FS25)
 
-> **Development status — 1 January 2027:** newest test package **0.1.31.0** (804 files; SHA-256 `19e0fcdcdc8436934c08f661f4aa9fae9f44a6fec0ca292cffb63eb2fc985fa0`). [Review branch `review/furniture-0.1.31.0`](https://github.com/DonLumioni/FS25_TheContractorsFurniture/tree/review/furniture-0.1.31.0), commit `ed78b063d709`. This is a development snapshot, not a release or game acceptance. The default-branch sources and release history below remain historical until promoted. 
+> **Development status — 2 January 2027:** newest test package **0.1.32.0** (808 files; SHA-256 `fd609c69b14e8a33c3f7657fac6d924bd7c93d5f398c7360463851e02a1de2ba`). [Review branch `review/furniture-0.1.32.0`](https://github.com/DonLumioni/FS25_TheContractorsFurniture/tree/review/furniture-0.1.32.0), commit `35a9047ae184`. This is a development snapshot, not a release or game acceptance. The default-branch sources and release history below remain historical until promoted. 
 
 ![Logo](docs/logo.png)
 
